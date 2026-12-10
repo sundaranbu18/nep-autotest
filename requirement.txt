@@ -1,2 +1,0 @@
-install playwright python and pytest
-install the playwright mcp from website

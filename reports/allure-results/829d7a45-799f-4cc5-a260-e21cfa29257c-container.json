@@ -1,1 +1,0 @@
-{"uuid": "8de69de6-0c0f-44e9-81dd-e4d915fd656a", "befores": [{"name": "pytestbdd_stepdef_then_Program Manager details should be displayed", "status": "passed", "start": 1796406259375, "stop": 1796406259375}], "afters": [{"name": "pytestbdd_stepdef_then_Program Manager details should be displayed::<lambda>", "start": 1796406264286}], "start": 1796406259374, "stop": 1796406264286}

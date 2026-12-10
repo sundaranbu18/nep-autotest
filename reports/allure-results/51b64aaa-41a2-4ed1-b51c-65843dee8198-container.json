@@ -1,1 +1,0 @@
-{"uuid": "217d3ba3-4dc4-4543-87bf-d911158c8d02", "befores": [{"name": "pytestbdd_stepdef_then_My Profile page should be displayed", "status": "passed", "start": 1796905394547, "stop": 1796905394548}], "afters": [{"name": "pytestbdd_stepdef_then_My Profile page should be displayed::<lambda>", "start": 1796905693675}], "start": 1796905394547, "stop": 1796905693675}

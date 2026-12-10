@@ -1,1 +1,0 @@
-{"uuid": "6c01cf0e-730e-4a9c-bded-df535c4a1f1b", "befores": [{"name": "pytestbdd_stepdef_when_FPO user opens buyer \"Priya K\"", "status": "passed", "start": 1796241002012, "stop": 1796241002012}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user opens buyer \"Priya K\"::<lambda>", "start": 1796241029694}], "start": 1796241002012, "stop": 1796241029694}

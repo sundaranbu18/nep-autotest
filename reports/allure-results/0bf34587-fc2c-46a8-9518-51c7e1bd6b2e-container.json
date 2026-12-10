@@ -1,1 +1,0 @@
-{"uuid": "a90e57a4-4135-403f-98f7-cd85013bc1f1", "befores": [{"name": "pytestbdd_stepdef_then_FPO user should be on the Home page", "status": "passed", "start": 1796479878021, "stop": 1796479878021}], "afters": [{"name": "pytestbdd_stepdef_then_FPO user should be on the Home page::<lambda>", "start": 1796479879758}], "start": 1796479878021, "stop": 1796479879758}

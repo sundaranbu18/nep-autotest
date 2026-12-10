@@ -1,0 +1,20 @@
+# Target environments. Select with NEP_ENV=<name> (default: dev).
+# Any value can still be overridden by an explicit NEP_* environment variable.
+
+dev:
+  # dev.wadhwaniliftoff.ai redirects here; target the final host so
+  # saved sessions (localStorage is per-origin) match the pages under test.
+  base_url: https://dev.wadhwanientrepreneur.ai
+  lms_host_prefix: https://lms.
+
+staging:
+  # Placeholder: confirm the real staging host before use.
+  base_url: https://staging.wadhwaniliftoff.ai
+  lms_host_prefix: https://lms.
+
+prod:
+  # Placeholder: confirm the real production host before use.
+  base_url: https://wadhwaniliftoff.ai
+  lms_host_prefix: https://lms.
+  # Never run data-mutating (@destructive) scenarios here.
+  read_only: true

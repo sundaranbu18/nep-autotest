@@ -1,1 +1,0 @@
-{"uuid": "d1a8e2c1-745f-48b1-992c-50c14ab71e14", "befores": [{"name": "pytestbdd_stepdef_then_Community Network page should be displayed", "status": "passed", "start": 1796408345008, "stop": 1796408345008}], "afters": [{"name": "pytestbdd_stepdef_then_Community Network page should be displayed::<lambda>", "start": 1796408350607}], "start": 1796408345008, "stop": 1796408350608}

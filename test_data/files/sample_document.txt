@@ -1,0 +1,1 @@
+Plain text file used to check that non-image uploads are rejected.

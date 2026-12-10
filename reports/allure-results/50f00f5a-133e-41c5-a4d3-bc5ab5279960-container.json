@@ -1,1 +1,0 @@
-{"uuid": "83b03d83-81d9-44f0-82f9-4ca4be8a73f6", "befores": [{"name": "pytestbdd_stepdef_when_FPO user opens the Sent tab", "status": "passed", "start": 1796904901427, "stop": 1796904901428}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user opens the Sent tab::<lambda>", "start": 1796904914023}], "start": 1796904901427, "stop": 1796904914023}

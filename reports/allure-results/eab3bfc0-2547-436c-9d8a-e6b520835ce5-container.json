@@ -1,1 +1,0 @@
-{"uuid": "64537657-d502-4d33-986c-a54f4b9fdcd3", "befores": [{"name": "pytestbdd_stepdef_then_My Profile option should be visible", "status": "passed", "start": 1796236068704, "stop": 1796236068704}], "afters": [{"name": "pytestbdd_stepdef_then_My Profile option should be visible::<lambda>", "start": 1796236415746}], "start": 1796236068704, "stop": 1796236415746}

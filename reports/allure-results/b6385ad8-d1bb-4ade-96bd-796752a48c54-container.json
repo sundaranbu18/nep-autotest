@@ -1,1 +1,0 @@
-{"uuid": "a713116a-148a-4fda-8bba-6b05800ea6be", "befores": [{"name": "pytestbdd_stepdef_then_original buyer listings should be restored", "status": "passed", "start": 1796240125974, "stop": 1796240125974}], "afters": [{"name": "pytestbdd_stepdef_then_original buyer listings should be restored::<lambda>", "start": 1796240193857}], "start": 1796240125974, "stop": 1796240193858}

@@ -1,1 +1,0 @@
-{"uuid": "3983c4a2-8dba-4601-ab13-58faddd98688", "befores": [{"name": "pytestbdd_stepdef_then_each community user card should display:", "status": "passed", "start": 1796408622516, "stop": 1796408622516}], "afters": [{"name": "pytestbdd_stepdef_then_each community user card should display:::<lambda>", "start": 1796408650188}], "start": 1796408622516, "stop": 1796408650188}

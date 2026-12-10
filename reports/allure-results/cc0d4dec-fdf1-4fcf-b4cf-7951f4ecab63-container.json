@@ -1,1 +1,0 @@
-{"uuid": "0a09acc5-bc5a-4b04-b1d8-b2eae6ab4069", "befores": [{"name": "pytestbdd_stepdef_then_cohort name and details should be displayed", "status": "passed", "start": 1796406233515, "stop": 1796406233515}], "afters": [{"name": "pytestbdd_stepdef_then_cohort name and details should be displayed::<lambda>", "start": 1796406235179}], "start": 1796406233515, "stop": 1796406235179}

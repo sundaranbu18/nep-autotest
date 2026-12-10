@@ -1,1 +1,0 @@
-{"uuid": "223aeaea-f614-46dd-a131-09bceda50a05", "befores": [{"name": "pytestbdd_stepdef_when_FPO user opens My Connections", "status": "passed", "start": 1796408809892, "stop": 1796408809892}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user opens My Connections::<lambda>", "start": 1796408818222}], "start": 1796408809892, "stop": 1796408818222}

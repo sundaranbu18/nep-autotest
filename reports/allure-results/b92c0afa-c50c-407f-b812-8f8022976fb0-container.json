@@ -1,1 +1,0 @@
-{"uuid": "af18b656-e3dd-4608-af07-57873bff0ce5", "befores": [{"name": "pytestbdd_stepdef_when_FPO user clears buyer search criteria", "status": "passed", "start": 1796479671243, "stop": 1796479671243}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user clears buyer search criteria::<lambda>", "start": 1796479879995}], "start": 1796479671243, "stop": 1796479879995}

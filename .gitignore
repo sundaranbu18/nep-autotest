@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / sessions
+.env
+.auth/
+
+# Generated reports and Playwright artifacts
+reports/
+test-results/
+playwright-report/
+.playwright-mcp/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,1 +1,0 @@
-{"uuid": "7ff3ccba-e420-412b-935d-78bf73879eed", "befores": [{"name": "pytestbdd_stepdef_when_FPO user enters the crop name and variety", "status": "passed", "start": 1796240159742, "stop": 1796240159742}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user enters the crop name and variety::<lambda>", "start": 1796240193750}], "start": 1796240159742, "stop": 1796240193751}

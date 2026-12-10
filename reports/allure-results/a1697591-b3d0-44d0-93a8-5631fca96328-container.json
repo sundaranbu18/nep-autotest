@@ -1,1 +1,0 @@
-{"uuid": "2bdde51a-bc12-4734-b3e2-71a689e4d6f2", "befores": [{"name": "pytestbdd_stepdef_when_FPO user uploads a sample image attachment", "status": "passed", "start": 1796240384609, "stop": 1796240384609}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user uploads a sample image attachment::<lambda>", "start": 1796240389360}], "start": 1796240384609, "stop": 1796240389360}

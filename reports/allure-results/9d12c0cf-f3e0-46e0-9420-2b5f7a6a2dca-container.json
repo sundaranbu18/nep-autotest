@@ -1,1 +1,0 @@
-{"uuid": "2d9a36d4-5312-4872-a6f9-ceeb287febfa", "befores": [{"name": "pytestbdd_stepdef_when_FPO user clicks the Clear All button", "status": "passed", "start": 1796904734726, "stop": 1796904734726}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user clicks the Clear All button::<lambda>", "start": 1796904794667}], "start": 1796904734726, "stop": 1796904794667}

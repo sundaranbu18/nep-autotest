@@ -1,1 +1,0 @@
-{"uuid": "1a53ca01-b1a4-4e17-89bb-33af0f5cefae", "children": ["96f099b9-f991-472c-833a-716360632f4e"], "befores": [{"name": "buyers_state", "status": "passed", "start": 1796405745019, "stop": 1796405745019}], "afters": [{"name": "buyers_state::<lambda>", "start": 1796405900408}], "start": 1796405745019, "stop": 1796405900409}

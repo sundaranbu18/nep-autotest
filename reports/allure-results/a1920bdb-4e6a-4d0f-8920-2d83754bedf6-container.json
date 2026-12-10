@@ -1,1 +1,0 @@
-{"uuid": "fda97048-042d-4199-9021-eb963f3b7983", "befores": [{"name": "pytestbdd_stepdef_then_each community user card should display:", "status": "passed", "start": 1796408792481, "stop": 1796408792482}], "afters": [{"name": "pytestbdd_stepdef_then_each community user card should display:::<lambda>", "start": 1796408818241}], "start": 1796408792481, "stop": 1796408818241}

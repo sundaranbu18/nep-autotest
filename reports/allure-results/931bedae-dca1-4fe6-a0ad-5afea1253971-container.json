@@ -1,1 +1,0 @@
-{"uuid": "7a8d8068-7d53-4167-a363-e631e5a728fc", "befores": [{"name": "pytestbdd_stepdef_then_Last Name field should be validated", "status": "passed", "start": 1796406380431, "stop": 1796406380431}], "afters": [{"name": "pytestbdd_stepdef_then_Last Name field should be validated::<lambda>", "start": 1796406676648}], "start": 1796406380431, "stop": 1796406676648}

@@ -1,1 +1,0 @@
-{"uuid": "cec36ca6-5efd-44e6-b237-4421abb9a275", "befores": [{"name": "pytestbdd_stepdef_then_Mobile Number field should be validated", "status": "passed", "start": 1796906185781, "stop": 1796906185781}], "afters": [{"name": "pytestbdd_stepdef_then_Mobile Number field should be validated::<lambda>", "start": 1796906225509}], "start": 1796906185781, "stop": 1796906225509}

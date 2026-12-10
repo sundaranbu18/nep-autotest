@@ -1,0 +1,65 @@
+name: E2E
+
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: "pytest -m expression"
+        default: "smoke"
+  schedule:
+    - cron: "30 1 * * *" # nightly regression (07:00 IST)
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      NEP_ENV: dev
+      NEP_FPO_PHONE: ${{ secrets.NEP_FPO_PHONE }}
+      NEP_FPO_OTP: ${{ secrets.NEP_FPO_OTP }}
+      NEP_INSTITUTE_PHONE: ${{ secrets.NEP_INSTITUTE_PHONE }}
+      NEP_INSTITUTE_OTP: ${{ secrets.NEP_INSTITUTE_OTP }}
+      NEP_COHORT_COMPLETED_PHONE: ${{ secrets.NEP_COHORT_COMPLETED_PHONE }}
+      NEP_COHORT_COMPLETED_OTP: ${{ secrets.NEP_COHORT_COMPLETED_OTP }}
+      NEP_ENTREPRENEUR_PHONE: ${{ secrets.NEP_ENTREPRENEUR_PHONE }}
+      NEP_ENTREPRENEUR_OTP: ${{ secrets.NEP_ENTREPRENEUR_OTP }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Select suite
+        id: suite
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_SUITE: ${{ github.event.inputs.suite }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            echo "expr=not destructive" >> "$GITHUB_OUTPUT"
+          elif [ -n "$INPUT_SUITE" ]; then
+            echo "expr=$INPUT_SUITE" >> "$GITHUB_OUTPUT"
+          else
+            echo "expr=smoke" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Run tests
+        env:
+          SUITE: ${{ steps.suite.outputs.expr }}
+          NEP_BROWSER_CHANNEL: ""   # CI uses the bundled Chromium installed above
+        run: python -m pytest -m "$SUITE" -n 4 --reruns 1
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-reports
+          path: reports/
+          retention-days: 14

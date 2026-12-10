@@ -1,0 +1,1 @@
+{"uuid": "77b908f6-7d5a-4778-bd69-10041e3443c8", "children": ["02efb6d7-5444-4cb3-8951-7322b3e420fe"], "befores": [{"name": "delete_output_dir", "status": "passed", "start": 1796239765279, "stop": 1796239765279}], "afters": [{"name": "delete_output_dir::<lambda>", "start": 1796239896123}], "start": 1796239765279, "stop": 1796239896123}

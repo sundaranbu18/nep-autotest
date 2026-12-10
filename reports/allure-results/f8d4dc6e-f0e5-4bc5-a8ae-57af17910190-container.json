@@ -1,0 +1,1 @@
+{"uuid": "53985204-e4ac-45b9-a692-13433f5d2518", "befores": [{"name": "pytestbdd_stepdef_then_profile should be saved successfully", "status": "passed", "start": 1796236210731, "stop": 1796236210731}], "afters": [{"name": "pytestbdd_stepdef_then_profile should be saved successfully::<lambda>", "start": 1796236415663}], "start": 1796236210731, "stop": 1796236415664}

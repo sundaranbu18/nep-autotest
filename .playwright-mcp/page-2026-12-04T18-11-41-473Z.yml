@@ -1,0 +1,143 @@
+- generic [ref=f1e2]:
+  - 'complementary "🔧 Test notice: scheduled maintenance Saturday 5th December, 10 PM to 12 AM IST. Details · Wadhwani Foundation Thank you for your patience." [ref=f1e3]':
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - text: "🔧 Test notice: scheduled maintenance Saturday 5th December, 10 PM to 12 AM IST."
+        - link "Details" [ref=f1e7] [cursor=pointer]:
+          - /url: https://www.google.com
+        - text: ·
+        - link "Wadhwani Foundation" [ref=f1e8] [cursor=pointer]:
+          - /url: https://www.wadhwanifoundation.org
+        - generic [ref=f1e9]: Thank you for your patience.
+      - generic [aria-hidden] [ref=f1e10]:
+        - text: "🔧 Test notice: scheduled maintenance Saturday 5th December, 10 PM to 12 AM IST."
+        - link [ref=f1e11] [cursor=pointer]:
+          - /url: https://www.google.com
+          - text: Details
+        - text: ·
+        - link [ref=f1e12] [cursor=pointer]:
+          - /url: https://www.wadhwanifoundation.org
+          - text: Wadhwani Foundation
+        - generic [ref=f1e13]: Thank you for your patience.
+    - button "Close" [ref=f1e14] [cursor=pointer]
+  - generic [ref=f1e735]:
+    - generic [ref=f1e736]:
+      - img "Wadhwani Foundation" [ref=f1e737] [cursor=pointer]
+      - navigation [ref=f1e738]:
+        - button "Home" [ref=f1e739] [cursor=pointer]
+        - button "Expert Connect" [ref=f1e744] [cursor=pointer]
+        - button "Buyers" [ref=f1e752] [cursor=pointer]
+        - button "Knowledge library" [ref=f1e755] [cursor=pointer]
+        - button "Community Network" [ref=f1e763] [cursor=pointer]
+        - button "Our Programs" [ref=f1e766] [cursor=pointer]
+        - button "About us" [ref=f1e776] [cursor=pointer]
+      - button "PK" [ref=f1e784] [cursor=pointer]
+    - generic [ref=f1e788]:
+      - heading "Community Network" [level=1] [ref=f1e789]
+      - paragraph [ref=f1e790]: Connect with founders and business leaders across NEN's extensive network of entrepreneurial ventures.
+      - tablist [ref=f1e791]:
+        - tab "Explore" [selected] [ref=f1e792] [cursor=pointer]
+        - tab "My Connections" [ref=f1e793] [cursor=pointer]
+        - tab "Requests received" [ref=f1e794] [cursor=pointer]
+        - tab "Sent" [ref=f1e795] [cursor=pointer]
+      - generic [ref=f1e796]:
+        - generic [ref=f1e797]:
+          - textbox "Search by founder name or venture name" [ref=f1e799]
+          - generic [ref=f1e800]:
+            - button "Sector" [ref=f1e802]
+            - button "Revenue" [ref=f1e807]
+            - button "Country" [ref=f1e812]
+        - generic [ref=f1e816]:
+          - generic [ref=f1e817]:
+            - generic [ref=f1e818]:
+              - img "Bebin K Raju" [ref=f1e820]
+              - generic [ref=f1e821]:
+                - heading "Bebin K Raju" [level=3] [ref=f1e822]
+                - paragraph [ref=f1e823]: Business Development Manager
+            - separator
+            - generic [ref=f1e824]:
+              - generic [ref=f1e825]:
+                - generic [ref=f1e826]: Location
+                - generic [ref=f1e831]: India
+              - generic [ref=f1e832]:
+                - generic [ref=f1e833]: Sector
+                - generic [ref=f1e837]: Healthcare
+              - generic [ref=f1e839]:
+                - generic [ref=f1e840]: Company size
+                - generic [ref=f1e844]: Pre-revenue
+            - generic [ref=f1e845]:
+              - button "View profile" [ref=f1e846] [cursor=pointer]
+              - button "Connect now" [ref=f1e847] [cursor=pointer]
+          - generic [ref=f1e851]:
+            - generic [ref=f1e852]:
+              - img "ok abhi" [ref=f1e854]
+              - generic [ref=f1e855]:
+                - heading "ok abhi" [level=3] [ref=f1e856]
+                - paragraph [ref=f1e857]: Product Designer
+            - separator
+            - generic [ref=f1e858]:
+              - generic [ref=f1e859]:
+                - generic [ref=f1e860]: Location
+                - generic [ref=f1e865]: India
+              - generic [ref=f1e866]:
+                - generic [ref=f1e867]: Sector
+                - generic [ref=f1e871]: Media & Entertainment
+              - generic [ref=f1e873]:
+                - generic [ref=f1e874]: Company size
+                - generic [ref=f1e878]: Pre-revenue
+            - generic [ref=f1e879]:
+              - button "View profile" [ref=f1e880] [cursor=pointer]
+              - button "Connect now" [ref=f1e881] [cursor=pointer]
+          - generic [ref=f1e885]:
+            - generic [ref=f1e886]:
+              - generic [aria-hidden] [ref=f1e887]: PK
+              - generic [ref=f1e888]:
+                - heading "Prati-47 Kaleli - WF" [level=3] [ref=f1e889]
+                - paragraph [ref=f1e890]: prati.co
+            - separator
+            - generic [ref=f1e891]:
+              - generic [ref=f1e892]:
+                - generic [ref=f1e893]: Location
+                - generic [ref=f1e898]: India
+              - generic [ref=f1e899]:
+                - generic [ref=f1e900]: Company size
+                - generic [ref=f1e904]: Pre-revenue
+            - generic [ref=f1e905]:
+              - button "View profile" [ref=f1e906] [cursor=pointer]
+              - button "Connected" [disabled] [ref=f1e907]
+          - generic [ref=f1e908]:
+            - generic [ref=f1e909]:
+              - generic [aria-hidden] [ref=f1e910]: PK
+              - heading "Pratibha-89 Kaleli-real no" [level=3] [ref=f1e912]
+            - separator
+            - generic [ref=f1e913]:
+              - generic [ref=f1e914]:
+                - generic [ref=f1e915]: Location
+                - generic [ref=f1e920]: India
+              - generic [ref=f1e921]:
+                - generic [ref=f1e922]: Company size
+                - generic [ref=f1e926]: Rs 1-5 Crore
+            - generic [ref=f1e927]:
+              - button "View profile" [ref=f1e928] [cursor=pointer]
+              - button "Connected" [disabled] [ref=f1e929]
+          - generic [ref=f1e930]:
+            - generic [ref=f1e931]:
+              - img "stu1-perf weidev" [ref=f1e933]
+              - generic [ref=f1e934]:
+                - heading "stu1-perf weidev" [level=3] [ref=f1e935]
+                - paragraph [ref=f1e936]: Founder & CEO
+                - paragraph [ref=f1e937]: MadhuRa-Venture
+            - separator
+            - generic [ref=f1e938]:
+              - generic [ref=f1e939]:
+                - generic [ref=f1e940]: Location
+                - generic [ref=f1e945]: India
+              - generic [ref=f1e946]:
+                - generic [ref=f1e947]: Sector
+                - generic [ref=f1e951]: Energy
+              - generic [ref=f1e953]:
+                - generic [ref=f1e954]: Company size
+                - generic [ref=f1e958]: Rs 1-5 Crore
+            - generic [ref=f1e959]:
+              - button "View profile" [ref=f1e960] [cursor=pointer]
+              - button "Request sent" [disabled] [ref=f1e961]

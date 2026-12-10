@@ -1,0 +1,186 @@
+- generic [ref=e2248]:
+  - generic [ref=e2249]:
+    - img "Wadhwani Foundation" [ref=e2250] [cursor=pointer]
+    - navigation [ref=e2251]:
+      - button "Home" [ref=e2252] [cursor=pointer]
+      - button "Expert Connect" [ref=e2257] [cursor=pointer]
+      - button "Buyers" [ref=e2265] [cursor=pointer]
+      - button "Knowledge library" [ref=e2268] [cursor=pointer]
+      - button "More" [ref=e2276] [cursor=pointer]
+    - button "PK" [ref=e2285] [cursor=pointer]
+  - generic [ref=e2289]:
+    - generic [ref=e2290]:
+      - heading "Find a vetted BUYER for your next growth move" [level=1] [ref=e2291]
+      - paragraph [ref=e2292]: Browse verified buyers, filter by crop, location, and MOQ — shortlist and connect with the right partners.
+    - generic [ref=e2293]:
+      - complementary [ref=e2294]:
+        - generic [ref=e2295]:
+          - generic [ref=e2297]:
+            - generic [ref=e2298]: Filters
+            - button "Clear all" [ref=e2299] [cursor=pointer]
+          - generic [ref=e2300]:
+            - group "Crop" [ref=e2301]:
+              - generic [ref=e2303]:
+                - generic [ref=e2304] [cursor=pointer]:
+                  - checkbox "Pomegranate" [ref=e2305]
+                  - checkbox [aria-hidden] [ref=e2306]
+                  - generic [ref=e2307]: Pomegranate
+                - generic [ref=e2308] [cursor=pointer]:
+                  - checkbox "Paddy" [ref=e2309]
+                  - checkbox [aria-hidden] [ref=e2310]
+                  - generic [ref=e2311]: Paddy
+                - generic [ref=e2312] [cursor=pointer]:
+                  - checkbox "Wheat" [ref=e2313]
+                  - checkbox [aria-hidden] [ref=e2314]
+                  - generic [ref=e2315]: Wheat
+            - group "Sourcing Location" [ref=e2316]:
+              - generic [ref=e2318]:
+                - generic [ref=e2319] [cursor=pointer]:
+                  - checkbox "Arunachal Pradesh" [ref=e2320]
+                  - checkbox [aria-hidden] [ref=e2321]
+                  - generic [ref=e2322]: Arunachal Pradesh
+                - generic [ref=e2323] [cursor=pointer]:
+                  - checkbox "Karnataka" [ref=e2324]
+                  - checkbox [aria-hidden] [ref=e2325]
+                  - generic [ref=e2326]: Karnataka
+                - generic [ref=e2327] [cursor=pointer]:
+                  - checkbox "Maharashtra" [ref=e2328]
+                  - checkbox [aria-hidden] [ref=e2329]
+                  - generic [ref=e2330]: Maharashtra
+                - generic [ref=e2331] [cursor=pointer]:
+                  - checkbox "Andhra Pradesh" [ref=e2332]
+                  - checkbox [aria-hidden] [ref=e2333]
+                  - generic [ref=e2334]: Andhra Pradesh
+                - generic [ref=e2335] [cursor=pointer]:
+                  - checkbox "Tamil Nadu" [ref=e2336]
+                  - checkbox [aria-hidden] [ref=e2337]
+                  - generic [ref=e2338]: Tamil Nadu
+                - button "Show more" [ref=e2339] [cursor=pointer]
+            - group "Procurement period" [ref=e2340]:
+              - generic [ref=e2342]:
+                - generic [ref=e2343] [cursor=pointer]:
+                  - checkbox "Active now" [ref=e2344]
+                  - checkbox [aria-hidden] [ref=e2345]
+                  - generic [ref=e2346]: Active now
+                - generic [ref=e2347] [cursor=pointer]:
+                  - checkbox "31 - 60 days" [ref=e2348]
+                  - checkbox [aria-hidden] [ref=e2349]
+                  - generic [ref=e2350]: 31 - 60 days
+      - generic [ref=e2351]:
+        - generic [ref=e2352]:
+          - heading "All Buyers" [level=2] [ref=e2353]
+          - textbox "Search buyers by name" [ref=e2355]:
+            - /placeholder: Search by buyer name
+        - list [ref=e2359]:
+          - listitem [ref=e2360]:
+            - 'button "Padmananda Kaleli Karnataka 2 more sourcing states: Andhra Pradesh, Maharashtra Pomegranate MOQ 2 MT per lot Procurement date 1 Dec - 31 May 2027 Accepted" [ref=e2361] [cursor=pointer]':
+              - generic [ref=e2362]:
+                - generic [ref=e2365]:
+                  - generic [ref=e2366]: Padmananda Kaleli
+                  - generic [ref=e2371]:
+                    - generic [ref=e2372]: Karnataka
+                    - 'button "2 more sourcing states: Andhra Pradesh, Maharashtra" [ref=e2373]': "+2"
+                - generic [ref=e2374]: Pomegranate
+                - generic [ref=e2377]:
+                  - generic [ref=e2378]: MOQ
+                  - generic [ref=e2379]: 2 MT per lot
+                - generic [ref=e2381]:
+                  - generic [ref=e2382]: Procurement date
+                  - generic [ref=e2383]: 1 Dec - 31 May 2027
+                - generic [ref=e2384]: Accepted
+          - listitem [ref=e2389]:
+            - 'button "Avni K Maharashtra 3 more sourcing states: Andhra Pradesh, Karnataka, Telangana Pomegranate MOQ 1 MT per lot — the smallest of the three, deliberately Procurement date 1 Dec - 31 May 2027 Accepted" [ref=e2390] [cursor=pointer]':
+              - generic [ref=e2391]:
+                - generic [ref=e2394]:
+                  - generic [ref=e2395]: Avni K
+                  - generic [ref=e2400]:
+                    - generic [ref=e2401]: Maharashtra
+                    - 'button "3 more sourcing states: Andhra Pradesh, Karnataka, Telangana" [ref=e2402]': "+3"
+                - generic [ref=e2403]: Pomegranate
+                - generic [ref=e2406]:
+                  - generic [ref=e2407]: MOQ
+                  - generic [ref=e2408]: 1 MT per lot — the smallest of the three, deliberately
+                - generic [ref=e2410]:
+                  - generic [ref=e2411]: Procurement date
+                  - generic [ref=e2412]: 1 Dec - 31 May 2027
+                - generic [ref=e2413]: Accepted
+          - listitem [ref=e2418]:
+            - 'button "Rahul G Andhra Pradesh 2 more sourcing states: Karnataka, Maharashtra You sent a request on 19 Nov 2026 Pomegranate MOQ 2 MT per lot Procurement date 1 Dec - 31 May 2027" [ref=e2419] [cursor=pointer]':
+              - generic [ref=e2420]:
+                - generic [ref=e2423]:
+                  - generic [ref=e2424]: Rahul G
+                  - generic [ref=e2429]:
+                    - generic [ref=e2430]: Andhra Pradesh
+                    - 'button "2 more sourcing states: Karnataka, Maharashtra" [ref=e2431]': "+2"
+                  - generic [ref=e2432]: You sent a request on 19 Nov 2026
+                - generic [ref=e2433]: Pomegranate
+                - generic [ref=e2436]:
+                  - generic [ref=e2437]: MOQ
+                  - generic [ref=e2438]: 2 MT per lot
+                - generic [ref=e2440]:
+                  - generic [ref=e2441]: Procurement date
+                  - generic [ref=e2442]: 1 Dec - 31 May 2027
+          - listitem [ref=e2443]:
+            - 'button "Pratibha Kaleli Arunachal Pradesh 2 more sourcing states: Karnataka, Maharashtra Pomegranate MOQ 3 MT per pick. One export container is about 14 MT, so a lot of 14 MT is preferred where the FPO can consolidate. Procurement date 15 Jan - 30 Apr 2027 Request sent 14 Oct 2026" [ref=e2444] [cursor=pointer]':
+              - generic [ref=e2445]:
+                - generic [ref=e2448]:
+                  - generic [ref=e2449]: Pratibha Kaleli
+                  - generic [ref=e2454]:
+                    - generic [ref=e2455]: Arunachal Pradesh
+                    - 'button "2 more sourcing states: Karnataka, Maharashtra" [ref=e2456]': "+2"
+                - generic [ref=e2457]: Pomegranate
+                - generic [ref=e2460]:
+                  - generic [ref=e2461]: MOQ
+                  - generic [ref=e2462]: 3 MT per pick. One export container is about 14 MT, so a lot of 14 MT is preferred where the FPO can consolidate.
+                - generic [ref=e2464]:
+                  - generic [ref=e2465]: Procurement date
+                  - generic [ref=e2466]: 15 Jan - 30 Apr 2027
+                - generic [ref=e2467]:
+                  - generic [ref=e2468]: Request sent
+                  - generic [ref=e2470]: 14 Oct 2026
+          - listitem [ref=e2471]:
+            - 'button "Deepak Srinivasan Tamil Nadu 5 more sourcing states: Bihar, Assam, Andhra Pradesh, Delhi, Goa You sent a request on 2 Dec 2026 Paddy MOQ 9 MT Procurement date 1 Oct - 31 Oct 2026" [ref=e2472] [cursor=pointer]':
+              - generic [ref=e2473]:
+                - generic [ref=e2476]:
+                  - generic [ref=e2477]: Deepak Srinivasan
+                  - generic [ref=e2482]:
+                    - generic [ref=e2483]: Tamil Nadu
+                    - 'button "5 more sourcing states: Bihar, Assam, Andhra Pradesh, Delhi, Goa" [ref=e2484]': "+5"
+                  - generic [ref=e2485]: You sent a request on 2 Dec 2026
+                - generic [ref=e2486]: Paddy
+                - generic [ref=e2489]:
+                  - generic [ref=e2490]: MOQ
+                  - generic [ref=e2491]: 9 MT
+                - generic [ref=e2493]:
+                  - generic [ref=e2494]: Procurement date
+                  - generic [ref=e2495]: 1 Oct - 31 Oct 2026
+          - listitem [ref=e2496]:
+            - 'button "Priya K Karnataka 3 more sourcing states: Maharashtra, Telangana, Andhra Pradesh You sent a request on 2 Dec 2026 Pomegranate MOQ 1 MT per lot — the smallest of the three, deliberately Procurement date 13 Oct - 31 Oct 2026" [ref=e2497] [cursor=pointer]':
+              - generic [ref=e2498]:
+                - generic [ref=e2501]:
+                  - generic [ref=e2502]: Priya K
+                  - generic [ref=e2507]:
+                    - generic [ref=e2508]: Karnataka
+                    - 'button "3 more sourcing states: Maharashtra, Telangana, Andhra Pradesh" [ref=e2509]': "+3"
+                  - generic [ref=e2510]: You sent a request on 2 Dec 2026
+                - generic [ref=e2511]: Pomegranate
+                - generic [ref=e2514]:
+                  - generic [ref=e2515]: MOQ
+                  - generic [ref=e2516]: 1 MT per lot — the smallest of the three, deliberately
+                - generic [ref=e2518]:
+                  - generic [ref=e2519]: Procurement date
+                  - generic [ref=e2520]: 13 Oct - 31 Oct 2026
+          - listitem [ref=e2521]:
+            - button "Deepak Srinivasan Tamil Nadu You sent a request on 2 Dec 2026 Wheat MOQ 10 MT Procurement date 14 Oct - 25 Oct 2026" [ref=e2522] [cursor=pointer]:
+              - generic [ref=e2523]:
+                - generic [ref=e2526]:
+                  - generic [ref=e2527]: Deepak Srinivasan
+                  - generic [ref=e2528]: Tamil Nadu
+                  - generic [ref=e2534]: You sent a request on 2 Dec 2026
+                - generic [ref=e2535]: Wheat
+                - generic [ref=e2538]:
+                  - generic [ref=e2539]: MOQ
+                  - generic [ref=e2540]: 10 MT
+                - generic [ref=e2542]:
+                  - generic [ref=e2543]: Procurement date
+                  - generic [ref=e2544]: 14 Oct - 25 Oct 2026

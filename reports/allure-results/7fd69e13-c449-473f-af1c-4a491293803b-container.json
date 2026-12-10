@@ -1,0 +1,1 @@
+{"uuid": "744d1c01-3a20-40f1-b57b-d1da7cc5c113", "children": ["59cf053e-3e94-4a04-8954-aaceb2a33feb"], "befores": [{"name": "_pytest_bdd_example", "status": "passed", "start": 1796402371851, "stop": 1796402371851}], "afters": [{"name": "_pytest_bdd_example::<lambda>", "start": 1796402397560}], "start": 1796402371851, "stop": 1796402397560}

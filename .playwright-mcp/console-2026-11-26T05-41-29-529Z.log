@@ -1,0 +1,5 @@
+[     974ms] [LOG] i18next: languageChanged en @ https://dev.wadhwanientrepreneur.ai/assets/index-CNB_QdYr.js:2
+[     974ms] [LOG] i18next: initialized {debug: true, initImmediate: true, ns: Array(1), defaultNS: nen, fallbackLng: Array(1)} @ https://dev.wadhwanientrepreneur.ai/assets/index-CNB_QdYr.js:2
+[    1591ms] [LOG] i18next: languageChanged en @ https://dev.wadhwanientrepreneur.ai/assets/index-CNB_QdYr.js:2
+[    1623ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://devapi.nep.wadhwanifoundation.org/api/v1/moduleservice/moodle/users/courses/dashboard:1
+[    1999ms] [LOG] Moodle cookies cleared @ https://dev.wadhwanientrepreneur.ai/assets/index-CNB_QdYr.js:2

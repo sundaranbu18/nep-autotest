@@ -1,0 +1,181 @@
+- generic [ref=e272]:
+  - generic [ref=e273]:
+    - img "Wadhwani Foundation" [ref=e274] [cursor=pointer]
+    - navigation [ref=e275]:
+      - button "Home" [ref=e276] [cursor=pointer]
+      - button "Expert Connect" [ref=e281] [cursor=pointer]
+      - button "Buyers" [ref=e289] [cursor=pointer]
+      - button "Knowledge library" [ref=e292] [cursor=pointer]
+      - button "More" [ref=e300] [cursor=pointer]
+    - button "PK" [ref=e309] [cursor=pointer]
+  - generic [ref=e313]:
+    - generic [ref=e315]:
+      - button "Collapse sidebar" [expanded] [ref=e317] [cursor=pointer]
+      - generic [ref=e319]:
+        - button "New chat" [ref=e320] [cursor=pointer]
+        - generic [ref=e323]:
+          - button "Goals and Roadmap 1" [ref=e324] [cursor=pointer]:
+            - generic [ref=e329]: Goals and Roadmap
+            - generic [ref=e330]: "1"
+          - separator [ref=e331]
+        - generic [ref=e332]:
+          - paragraph [ref=e333]: Recent conversations
+          - generic [ref=e334]:
+            - searchbox "Search conversation" [ref=e338]
+            - generic [aria-hidden] [ref=e339]: ⌘ K
+          - generic [ref=e340]:
+            - generic [ref=e341]: November 18, 2026
+            - button [ref=e342] [cursor=pointer]:
+              - paragraph [ref=e343]: How to start a business
+              - button "Delete chat" [ref=e344]
+            - button [ref=e348] [cursor=pointer]:
+              - paragraph [ref=e349]: How to start a business
+              - button "Delete chat" [ref=e350]
+            - button [ref=e354] [cursor=pointer]:
+              - paragraph [ref=e355]: How to start a business
+              - button "Delete chat" [ref=e356]
+            - button [ref=e360] [cursor=pointer]:
+              - paragraph [ref=e361]: Action plan
+              - button "Delete chat" [ref=e362]
+            - button [ref=e366] [cursor=pointer]:
+              - paragraph [ref=e367]: How to start a business
+              - button "Delete chat" [ref=e368]
+            - button [ref=e372] [cursor=pointer]:
+              - paragraph [ref=e373]: How to start a business
+              - button "Delete chat" [ref=e374]
+            - button [ref=e378] [cursor=pointer]:
+              - paragraph [ref=e379]: How to start a business
+              - button "Delete chat" [ref=e380]
+            - button [ref=e384] [cursor=pointer]:
+              - paragraph [ref=e385]: How to start a business
+              - button "Delete chat" [ref=e386]
+            - button [ref=e390] [cursor=pointer]:
+              - paragraph [ref=e391]: How to start a business
+              - button "Delete chat" [ref=e392]
+            - button [ref=e396] [cursor=pointer]:
+              - paragraph [ref=e397]: How to start a business
+              - button "Delete chat" [ref=e398]
+            - button [ref=e402] [cursor=pointer]:
+              - paragraph [ref=e403]: How to start a business
+              - button "Delete chat" [ref=e404]
+            - button [ref=e408] [cursor=pointer]:
+              - paragraph [ref=e409]: How to start a business
+              - button "Delete chat" [ref=e410]
+            - button [ref=e414] [cursor=pointer]:
+              - paragraph [ref=e415]: How to start a business
+              - button "Delete chat" [ref=e416]
+            - button [ref=e420] [cursor=pointer]:
+              - paragraph [ref=e421]: How to start a business
+              - button "Delete chat" [ref=e422]
+            - button [ref=e426] [cursor=pointer]:
+              - paragraph [ref=e427]: How to start a business
+              - button "Delete chat" [ref=e428]
+            - button [ref=e432] [cursor=pointer]:
+              - paragraph [ref=e433]: How to explore the waste management
+              - button "Delete chat" [ref=e434]
+            - button [ref=e438] [cursor=pointer]:
+              - paragraph [ref=e439]: How to explore the waste management
+              - button "Delete chat" [ref=e440]
+            - button [ref=e444] [cursor=pointer]:
+              - paragraph [ref=e445]: How to explore the waste management
+              - button "Delete chat" [ref=e446]
+            - button [ref=e450] [cursor=pointer]:
+              - paragraph [ref=e451]: How to start a business
+              - button "Delete chat" [ref=e452]
+            - generic [ref=e456]: November 17, 2026
+            - button [ref=e457] [cursor=pointer]:
+              - paragraph [ref=e458]: How to start a business
+              - button "Delete chat" [ref=e459]
+    - main [ref=e463]:
+      - generic [ref=e464]:
+        - generic [ref=e465]:
+          - region "what's urgent in your business today?" [ref=e466]:
+            - generic [ref=e467]:
+              - paragraph [ref=e468]: Hi Pratibha, Welcome to Wadhwani Entrepreneur AI
+              - heading "what's urgent in your business today?" [level=1] [ref=e469]
+              - paragraph [ref=e470]: Tell us what's happening in your business. Whether it's an urgent challenge or a growth opportunity, we'll help you find the right way forward.
+          - region "Describe your business challenge" [ref=e471]:
+            - generic [ref=e472]:
+              - generic [ref=e477]: Describe your business challenge
+              - textbox "Describe your business challenge" [ref=e478]:
+                - /placeholder: Tell us what's happening in your business in English or Hindi
+              - img "mic-header-image" [ref=e483] [cursor=pointer]
+            - generic [ref=e484]:
+              - paragraph [ref=e485]:
+                - text: Or tap what's closest to your situation
+                - generic [aria-hidden] [ref=e486]: 👇
+              - group "Or tap what's closest to your situation" [ref=e487]:
+                - button "Cash is tight" [ref=e488] [cursor=pointer]
+                - button "Got a GST or legal notice" [ref=e491] [cursor=pointer]
+                - button "Need staff urgently" [ref=e494] [cursor=pointer]
+                - button "Lost a key customer" [ref=e497] [cursor=pointer]
+                - button "Grow my business" [ref=e500] [cursor=pointer]
+        - region "From \"What do I do?\" to getting it done." [ref=e506]:
+          - generic [ref=e507]:
+            - paragraph [ref=e508]: FROM A CHALLENGE TO A REAL PLAN
+            - heading "From \"What do I do?\" to getting it done." [level=2] [ref=e509]
+            - paragraph [ref=e510]: Discover how a simple conversation turns your business challenge into clear actions and meaningful progress.
+          - generic [ref=e511]:
+            - article [ref=e512]:
+              - generic [ref=e513]: "1"
+              - heading "We understand your business" [level=3] [ref=e514]
+              - paragraph [ref=e515]: Tell us what's happening. Genie AI asks a few relevant questions to understand your business challenges, goals, and priorities.
+              - generic [aria-hidden] [ref=e517]:
+                - generic [ref=e518]: Genie AI
+                - paragraph [ref=e524]: “Where is the cash pressure right now?”
+                - generic [ref=e525]:
+                  - generic [ref=e526]: Stuck payments
+                  - generic [ref=e527]: Working capital for launch
+                  - generic [ref=e528]: Hiring
+            - article [ref=e529]:
+              - generic [ref=e530]: "2"
+              - heading "Connect right Experts who's solved it before" [level=3] [ref=e531]
+              - paragraph [ref=e532]: Get matched with experienced experts who've solved similar business challenges. Receive practical guidance from the right people to make informed decisions and move forward.
+              - generic [aria-hidden] [ref=e534]:
+                - generic [ref=e535]: Handpicked experts
+                - paragraph [ref=e542]: Found 3 experts experienced in working-capital planning and business financing.
+                - generic [ref=e543]:
+                  - paragraph [ref=e545]: Helped 1000+ SMBs
+                  - paragraph [ref=e547]: Helped 900+ SMBs
+                  - paragraph [ref=e549]: Helped 750+ SMBs
+            - article [ref=e550]:
+              - generic [ref=e551]: "3"
+              - heading "Get a practical action plan you can act on" [level=3] [ref=e552]
+              - paragraph [ref=e553]: Receive a practical personalised roadmap for your smb with clear actions and realistic timelines. Track your progress, get guidance along the way, and know what to do next.
+              - generic [aria-hidden] [ref=e555]:
+                - generic [ref=e556]:
+                  - generic [ref=e562]: Your action plan
+                  - generic [ref=e563]: 4 steps
+                - list [ref=e564]:
+                  - listitem [ref=e565]:
+                    - generic [ref=e569]: Estimate 90-day cash need
+                    - emphasis [ref=e570]: Completed
+                  - listitem [ref=e571]:
+                    - generic [ref=e575]: Cut upfront cost, asset-light launch
+                    - emphasis [ref=e576]: Due in 3 days
+                  - listitem [ref=e577]:
+                    - generic [ref=e580]: Compare NBFC vs invoice financing
+                    - emphasis [ref=e581]: 2–3 weeks
+        - region "This week, owners like you came in with…" [ref=e582]:
+          - generic [ref=e583]:
+            - paragraph [ref=e584]: REAL STORIES
+            - heading "This week, owners like you came in with…" [level=2] [ref=e585]
+            - paragraph [ref=e586]: Real problems, anonymised. Tap one to start from where they did.
+          - generic [ref=e587]:
+            - button "MSME “Got a GST notice and my CA is on leave.” A clear response plan, with relevant expert support" [ref=e588] [cursor=pointer]:
+              - generic [ref=e589]: MSME
+              - generic [ref=e591]: “Got a GST notice and my CA is on leave.”
+              - generic [ref=e592]: A clear response plan, with relevant expert support
+            - button "Startup “A big buyer takes 90 days to pay. I can’t buy raw material.” Actions to manage cash pressure and collections" [ref=e597] [cursor=pointer]:
+              - generic [ref=e598]: Startup
+              - generic [ref=e600]: “A big buyer takes 90 days to pay. I can’t buy raw material.”
+              - generic [ref=e601]: Actions to manage cash pressure and collections
+            - button "MSME “I want to enter a new market but can’t fund a branch.” Growth tasks to test demand before expanding" [ref=e606] [cursor=pointer]:
+              - generic [ref=e607]: MSME
+              - generic [ref=e609]: “I want to enter a new market but can’t fund a branch.”
+              - generic [ref=e610]: Growth tasks to test demand before expanding
+        - generic [ref=e614]:
+          - generic [ref=e615]: Backed by the Wadhwani Foundation
+          - generic [ref=e619]: Vetted experts across India
+          - generic [ref=e625]: Curated knowledge and live sessions
+          - generic [ref=e630]: Built for Indian SMB

@@ -1,0 +1,166 @@
+- generic [ref=e1]:
+  - generic [ref=e938]:
+    - generic [ref=e939]:
+      - img [ref=e1127] [cursor=pointer]
+      - navigation [ref=e941]:
+        - button [ref=e1128] [cursor=pointer]:
+          - generic [ref=e946]: Home
+        - button [ref=e1129] [cursor=pointer]:
+          - generic [ref=e954]: Expert Connect
+        - button [ref=e1130] [cursor=pointer]:
+          - generic [ref=e957]: Buyers
+        - button [ref=e1131] [cursor=pointer]:
+          - generic [ref=e965]: Knowledge library
+        - button [ref=e1132] [cursor=pointer]:
+          - generic [ref=e972]: More
+      - button [ref=e1133] [cursor=pointer]:
+        - generic [ref=e976]: PK
+    - generic [ref=e980]:
+      - button [ref=e1134] [cursor=pointer]: Back
+      - generic [ref=e985]:
+        - generic [ref=e988]:
+          - generic [ref=e990]:
+            - heading [level=1] [ref=e1135]: Priya K
+            - generic [ref=e992]: Karnataka, Maharashtra, Telangana, Andhra Pradesh
+            - generic [ref=e997]: You sent a request on 2 Dec 2026
+          - button [ref=e1136] [cursor=pointer]: Send connection request
+        - generic [ref=e999]:
+          - generic [ref=e1000]:
+            - generic [ref=e1002]:
+              - generic [ref=e1003]:
+                - heading [level=2] [ref=e1137]: Pomegranate
+                - generic [ref=e1005]:
+                  - generic [ref=e1006]: "Variety:"
+                  - generic [ref=e1007]: Bhagwa preferred; Kesar and Ganesh accepted into the lower grades
+              - paragraph [ref=e1008]: All grades are bought and sorted at the buyer's collection centre. The FPO does not have to pre-grade.
+            - generic [ref=e1011]:
+              - heading [level=2] [ref=e1139]: Certifications and compliance requirements
+              - generic [ref=e1013]:
+                - generic [ref=e1014]:
+                  - checkbox [checked] [disabled] [ref=e1140]
+                  - generic [ref=e1018]: FSSAI
+                - generic [ref=e1019]:
+                  - checkbox [checked] [disabled] [ref=e1141]
+                  - generic [ref=e1023]: GST
+                - generic [ref=e1024]:
+                  - checkbox [checked] [disabled] [ref=e1142]
+                  - generic [ref=e1028]: Organic Certificate
+                - generic [ref=e1029]:
+                  - checkbox [checked] [disabled] [ref=e1143]
+                  - generic [ref=e1033]: Photo
+                - generic [ref=e1034]:
+                  - checkbox [checked] [disabled] [ref=e1144]
+                  - generic [ref=e1038]: Video
+                - generic [ref=e1039]:
+                  - checkbox [checked] [disabled] [ref=e1145]
+                  - generic [ref=e1043]: Lab Report
+            - generic [ref=e1044]:
+              - generic [ref=e1045]:
+                - heading [level=2] [ref=e1146]: Delivery Address
+                - generic [ref=e1048]:
+                  - generic [ref=e1049]: Location 1
+                  - generic [ref=e1050]: Vegrow collection centre, Vijayapura. (Map pin to be added)
+              - generic [ref=e1051]:
+                - heading [level=2] [ref=e1147]: Billing Address
+                - generic [ref=e1053]: RST, BLR 29XXXXXXXXXX1ZX [placeholder — to be collected]
+            - generic [ref=e1055]:
+              - heading [level=2] [ref=e1148]: Other T&Cs
+              - paragraph [ref=e1057]: "\"• Rate card is published daily and changes with the market; the FPO should confirm the rate on the morning of dispatch. • Grading is final at the collection centre. • No certification needed, which also means no premium.\""
+          - complementary [ref=e1059]:
+            - generic [ref=e1060]:
+              - generic [ref=e1061]:
+                - heading [level=3] [ref=e1149]: MOQ
+                - generic [ref=e1066]: 1 MT per lot — the smallest of the three, deliberately
+              - generic [ref=e1067]:
+                - heading [level=3] [ref=e1150]: Procurement date
+                - generic [ref=e1072]: 13 Oct - 31 Oct 2026
+            - separator [ref=e1073]
+            - generic [ref=e1074]:
+              - heading [level=3] [ref=e1151]: Quality Parameters
+              - generic [ref=e1080]:
+                - generic [ref=e1081]:
+                  - generic [ref=e1082]: "\"• Grade A"
+                  - generic [ref=e1083]: 250 g and above
+                - generic [ref=e1084]:
+                  - generic [ref=e1085]: Grade B
+                  - generic [ref=e1086]: 180–250 g
+                - generic [ref=e1087]:
+                  - generic [ref=e1088]: Grade C
+                  - generic [ref=e1089]: "below 180 g — each grade priced separately on the day's rate card • Freshness: picked within the last 48 hours • Soft"
+                - generic [ref=e1090]:
+                  - generic [ref=e1091]: Shrivelled or rotten fruit
+                  - generic [ref=e1092]: "not accepted • Skin cracks: under 10% of the fruit surface • No specific Brix or certification requirement\""
+            - separator [ref=e1093]
+            - generic [ref=e1094]:
+              - generic [ref=e1095]:
+                - generic [aria-hidden] [ref=e1096]: ₹
+                - heading [level=3] [ref=e1152]: Payment Terms
+              - generic [ref=e1098]:
+                - generic [ref=e1099]:
+                  - generic [ref=e1100]: Advance
+                  - generic [ref=e1101]: T+3 days from grading — fastest of the three buyers
+                - generic [ref=e1102]:
+                  - generic [ref=e1103]: Credit Days
+                  - generic [ref=e1104]: 5 days
+            - separator [ref=e1105]
+            - generic [ref=e1106]:
+              - heading [level=3] [ref=e1153]: Sourcing States
+              - list [ref=e1112]:
+                - listitem [ref=e1113]: Karnataka
+                - listitem [ref=e1114]: Maharashtra
+                - listitem [ref=e1115]: Telangana
+                - listitem [ref=e1116]: Andhra Pradesh
+            - separator [ref=e1117]
+            - generic [ref=e1118]:
+              - heading [level=3] [ref=e1154]: Pickup Feasibility Locations
+              - paragraph [ref=e1126]: Vijayapura, Bagalkot, Ballari, Koppal, Chitradurga, Raichur
+  - dialog "Submit Connection Request" [ref=e1158]:
+    - generic [ref=e1160]:
+      - button "Close" [active] [ref=e1161] [cursor=pointer]
+      - generic [ref=e1165]:
+        - generic [ref=e1166]:
+          - heading "Submit Connection Request" [level=2] [ref=e1167]
+          - paragraph [ref=e1168]: Introduce your procurement requirements to establish a direct trade channel.
+        - generic [ref=e1170]:
+          - generic [ref=e1172]:
+            - generic [ref=e1173]:
+              - generic [ref=e1174]: Priya K |
+              - generic [ref=e1175]: Karnataka, Maharashtra, Telangana, Andhra Pradesh
+            - generic [ref=e1176]:
+              - generic [ref=e1177]: Pomegranate
+              - generic [ref=e1178]:
+                - generic [ref=e1179]: "Variety:"
+                - generic [ref=e1180]: Bhagwa preferred; Kesar and Ganesh accepted into the lower grades
+          - generic [ref=e1181]:
+            - generic [ref=e1182]:
+              - generic [ref=e1183]: MOQ
+              - generic [ref=e1184]: ": 1 MT per lot — the smallest of the three, deliberately"
+            - generic [ref=e1185]:
+              - generic [ref=e1186]: Procurement date
+              - generic [ref=e1187]: ": 13 Oct - 31 Oct 2026"
+        - generic [ref=e1188]:
+          - generic [ref=e1189]:
+            - generic [ref=e1190]:
+              - generic [ref=e1191]: Crop Name & Variety*
+              - textbox "Crop Name & Variety" [ref=e1192]: Pomegranate - Bhagwa preferred; Kesar and Ganesh accepted into the lower grades
+            - generic [ref=e1193]:
+              - generic [ref=e1194]: Available Qty (in kg/quintal/ton)*
+              - textbox "Available Qty (in kg/quintal/ton)" [ref=e1195]:
+                - /placeholder: e.g. 500 quintals
+            - generic [ref=e1196]:
+              - generic [ref=e1197]: Available From*
+              - generic [ref=e1198]:
+                - textbox "Available From" [ref=e1199]
+                - button "Open calendar" [ref=e1200] [cursor=pointer]
+          - generic [ref=e1203]:
+            - generic [ref=e1204]:
+              - generic [ref=e1205]: Upload Photo of Crop
+              - button "Upload Photo of Crop Click to upload or drag and drop JPG, PNG up to 5MB" [ref=e1206]
+              - generic [ref=e1211] [cursor=pointer]:
+                - generic [ref=e1212]: Click to upload or drag and drop
+                - generic [ref=e1213]: JPG, PNG up to 5MB
+            - generic [ref=e1214]:
+              - generic [ref=e1215]: Additional Information (optional)
+              - textbox "Additional Information (optional)" [ref=e1216]:
+                - /placeholder: Add any additional details about the crop, packaging, or logistics...
+        - button "Submit Connection Request" [ref=e1218] [cursor=pointer]

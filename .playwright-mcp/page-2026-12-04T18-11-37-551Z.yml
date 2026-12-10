@@ -1,0 +1,78 @@
+- generic [ref=f1e2]:
+  - 'complementary "🔧 Test notice: scheduled maintenance Saturday 5th December, 10 PM to 12 AM IST. Details · Wadhwani Foundation Thank you for your patience." [ref=f1e3]':
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - text: "🔧 Test notice: scheduled maintenance Saturday 5th December, 10 PM to 12 AM IST."
+        - link "Details" [ref=f1e7] [cursor=pointer]:
+          - /url: https://www.google.com
+        - text: ·
+        - link "Wadhwani Foundation" [ref=f1e8] [cursor=pointer]:
+          - /url: https://www.wadhwanifoundation.org
+        - generic [ref=f1e9]: Thank you for your patience.
+      - generic [aria-hidden] [ref=f1e10]:
+        - text: "🔧 Test notice: scheduled maintenance Saturday 5th December, 10 PM to 12 AM IST."
+        - link [ref=f1e11] [cursor=pointer]:
+          - /url: https://www.google.com
+          - text: Details
+        - text: ·
+        - link [ref=f1e12] [cursor=pointer]:
+          - /url: https://www.wadhwanifoundation.org
+          - text: Wadhwani Foundation
+        - generic [ref=f1e13]: Thank you for your patience.
+    - button "Close" [ref=f1e14] [cursor=pointer]
+  - generic [ref=f1e626]:
+    - generic [ref=f1e627]:
+      - img "Wadhwani Foundation" [ref=f1e628] [cursor=pointer]
+      - navigation [ref=f1e629]:
+        - button "Home" [ref=f1e630] [cursor=pointer]
+        - button "Expert Connect" [ref=f1e635] [cursor=pointer]
+        - button "Buyers" [ref=f1e643] [cursor=pointer]
+        - button "Knowledge library" [ref=f1e646] [cursor=pointer]
+        - button "Community Network" [ref=f1e654] [cursor=pointer]
+        - button "Our Programs" [ref=f1e657] [cursor=pointer]
+        - button "About us" [ref=f1e667] [cursor=pointer]
+      - button "PK" [ref=f1e675] [cursor=pointer]
+    - generic [ref=f1e679]:
+      - button "Back to Community" [ref=f1e680] [cursor=pointer]
+      - generic [ref=f1e683]:
+        - generic [ref=f1e684]:
+          - generic [ref=f1e685]:
+            - img "Bebin K Raju" [ref=f1e687]
+            - heading "Bebin K Raju" [level=2] [ref=f1e688]
+            - paragraph [ref=f1e689]: Business Development Manager
+            - separator [ref=f1e690]
+            - paragraph [ref=f1e691]: India
+          - button "Connect now" [ref=f1e695] [cursor=pointer]
+        - generic [ref=f1e699]:
+          - generic [ref=f1e700]:
+            - heading "Company Details" [level=3] [ref=f1e701]
+            - generic [ref=f1e702]:
+              - generic [ref=f1e703]:
+                - paragraph [ref=f1e704]: Company Name
+                - paragraph [ref=f1e705]: —
+              - generic [ref=f1e706]:
+                - paragraph [ref=f1e707]: Sector
+                - paragraph [ref=f1e708]: Healthcare
+              - generic [ref=f1e709]:
+                - paragraph [ref=f1e710]: Company size
+                - paragraph [ref=f1e711]: Pre-revenue
+              - generic [ref=f1e712]:
+                - paragraph [ref=f1e713]: Website
+                - paragraph [ref=f1e714]: https://example.net
+              - generic [ref=f1e715]:
+                - paragraph [ref=f1e716]: Date of Joining the Program
+                - paragraph [ref=f1e717]: July 2026
+              - generic [ref=f1e718]:
+                - paragraph [ref=f1e719]: Company Type
+                - paragraph [ref=f1e720]: Startup
+          - generic [ref=f1e721]:
+            - heading "About the Company" [level=4] [ref=f1e722]
+            - paragraph [ref=f1e723]: A SaaS-based financial management solution that provides businesses with real-time visibility into revenue, expenses, and cash flow.
+          - generic [ref=f1e724]:
+            - heading "Customers & Suppliers" [level=4] [ref=f1e725]
+            - paragraph [ref=f1e726]: Growing businesses, finance teams, and CFO organizations looking for better financial visibility and reporting.
+          - generic [ref=f1e727]:
+            - generic [ref=f1e728]:
+              - paragraph [ref=f1e729]: Program Enrolled in
+              - paragraph [ref=f1e730]: NEN Liftoff Program
+            - generic [ref=f1e731]: Program Management

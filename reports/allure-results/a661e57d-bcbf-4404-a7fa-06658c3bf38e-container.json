@@ -1,0 +1,1 @@
+{"uuid": "8294ef25-c1fe-46bd-9714-cb1ac5b49284", "befores": [{"name": "pytestbdd_stepdef_then_Email ID field should be validated", "status": "passed", "start": 1796906174585, "stop": 1796906174585}], "afters": [{"name": "pytestbdd_stepdef_then_Email ID field should be validated::<lambda>", "start": 1796906225518}], "start": 1796906174585, "stop": 1796906225518}

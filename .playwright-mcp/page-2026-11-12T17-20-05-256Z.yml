@@ -1,0 +1,127 @@
+- main [ref=e6]:
+  - generic [ref=e8]:
+    - generic [ref=e9]:
+      - img "Wadhwani Foundation" [ref=e10]
+      - navigation "Main navigation" [ref=e11]:
+        - button "Home" [ref=e12] [cursor=pointer]
+        - button "Our Programs" [ref=e17] [cursor=pointer]
+        - button "About Us" [ref=e26] [cursor=pointer]
+    - region "Solve business challenges and grow with action plans for urgent needs." [ref=e32]:
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Welcome to Wadhwani Entrepreneur AI
+        - heading "Solve business challenges and grow with action plans for urgent needs." [level=1] [ref=e35]:
+          - generic [ref=e36]: Solve business challenges and grow with
+          - generic [ref=e37]: action plans for urgent needs.
+        - paragraph [ref=e39]: Tell us what’s happening in your business. Whether it’s an urgent challenge or a growth opportunity, we’ll help you find the right way forward.
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - button "Toggle country code dropdown" [ref=e48] [cursor=pointer]:
+              - generic [ref=e49]: "+91"
+            - generic [ref=e54]: Mobile number
+            - textbox "Mobile number" [ref=e55]:
+              - /placeholder: Enter your mobile number
+          - button "Send OTP" [ref=e56] [cursor=pointer]
+        - paragraph [ref=e57]:
+          - text: By continuing you agree to our
+          - link "Terms of use" [ref=e58] [cursor=pointer]:
+            - /url: https://wadhwanifoundation.org/terms/
+          - text: and
+          - link "Privacy policy" [ref=e59] [cursor=pointer]:
+            - /url: https://wadhwanifoundation.org/privacy-policy/
+          - text: .
+    - region "From “What do I do?” to getting it done." [ref=e60]:
+      - generic [ref=e61]:
+        - heading "From “What do I do?” to getting it done." [level=2] [ref=e62]
+        - paragraph [ref=e63]: Whether the problem is urgent or the ambition is long-term, Genie helps you turn it into actions.
+      - generic [ref=e64]:
+        - article [ref=e65]:
+          - generic [ref=e66]: "1"
+          - heading "Action plans for urgent needs" [level=3] [ref=e67]
+          - paragraph [ref=e68]: A cash crunch, legal notice or sudden staffing gap? Start with actions you can take right away.
+          - generic [ref=e69]:
+            - generic [aria-hidden] [ref=e70]: I have a cash crunch.
+            - generic [aria-hidden] [ref=e71]:
+              - generic [ref=e72]: Your immediate action plan
+              - list [ref=e77]:
+                - listitem [ref=e78]:
+                  - generic [ref=e79]: "1"
+                  - generic [ref=e80]: List the payments you must make first
+                - listitem [ref=e81]:
+                  - generic [ref=e82]: "2"
+                  - generic [ref=e83]: Follow up on outstanding customer payments
+                - listitem [ref=e84]:
+                  - generic [ref=e85]: "3"
+                  - generic [ref=e86]: Identify cash you can release from stock
+                - listitem [ref=e87]:
+                  - generic [ref=e88]: "4"
+                  - generic [ref=e89]: Make a short-term payment plan
+        - article [ref=e90]:
+          - generic [ref=e91]: "2"
+          - heading "Roadmaps for long-term growth" [level=3] [ref=e92]
+          - paragraph [ref=e93]: Want to grow your business? Build a clear direction with tasks to move toward that goal.
+          - generic [ref=e94]:
+            - generic [aria-hidden] [ref=e95]: How to grow my business?
+            - generic [aria-hidden] [ref=e96]:
+              - generic [ref=e97]: Your growth roadmap
+              - list [ref=e102]:
+                - listitem [ref=e103]:
+                  - generic [ref=e104]: "1"
+                  - generic [ref=e105]: Identify your most promising customers
+                - listitem [ref=e106]:
+                  - generic [ref=e107]: "2"
+                  - generic [ref=e108]: Choose one clear growth opportunity
+                - listitem [ref=e109]:
+                  - generic [ref=e110]: "3"
+                  - generic [ref=e111]: Test demand and refine your offer
+                - listitem [ref=e112]:
+                  - generic [ref=e113]: "4"
+                  - generic [ref=e114]: Track results and build on what works
+        - article [ref=e115]:
+          - generic [ref=e116]: "3"
+          - heading "Experts who’ve solved similar problems" [level=3] [ref=e117]
+          - paragraph [ref=e118]: Explore 500+ experts. Genie highlights people who have solved this problem—or a very similar one—before.
+          - generic [aria-hidden] [ref=e120]:
+            - generic [ref=e121]: Handpicked experts
+            - paragraph [ref=e126]: People with relevant experience, one-to-one.
+            - generic [ref=e127]:
+              - generic [ref=e128]: Working capital
+              - generic [ref=e130]: Sales & growth
+              - generic [ref=e132]: Operations
+            - paragraph [ref=e134]: 500+ experts · Illustrative portraits
+        - article [ref=e135]:
+          - generic [ref=e136]: "4"
+          - heading "Resources and live sessions" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Use guides, templates, videos and expert-led sessions to work through the next step in your plan.
+          - generic [aria-hidden] [ref=e140]:
+            - generic [ref=e141]: For your next step
+            - list [ref=e147]:
+              - listitem [ref=e148]: Useful guides & tools
+              - listitem [ref=e152]: Editable worksheets
+              - listitem [ref=e156]: Expert-led live sessions
+            - paragraph [ref=e160]: Practical support when it’s relevant
+    - region "Questions entrepreneurs like you ask us." [ref=e161]:
+      - generic [ref=e162]:
+        - heading "Questions entrepreneurs like you ask us." [level=2] [ref=e163]
+        - paragraph [ref=e164]: Examples of the business challenges owners bring to Genie AI—and the practical help they seek.
+      - generic [ref=e165]:
+        - article [ref=e166]:
+          - generic [ref=e167]: MSME
+          - paragraph [ref=e169]: “Got a GST notice and my CA is on leave.”
+          - paragraph [ref=e170]:
+            - generic [ref=e174]: A clear response plan, with relevant expert support
+        - article [ref=e175]:
+          - generic [ref=e176]: Startup
+          - paragraph [ref=e178]: “A big buyer takes 90 days to pay. I can’t buy raw material.”
+          - paragraph [ref=e179]:
+            - generic [ref=e183]: Actions to manage cash pressure and collections
+        - article [ref=e184]:
+          - generic [ref=e185]: MSME
+          - paragraph [ref=e187]: “I want to enter a new market but can’t fund a branch.”
+          - paragraph [ref=e188]:
+            - generic [ref=e191]: Growth tasks to test demand before expanding
+    - generic [ref=e192]:
+      - generic [ref=e193]: Backed by Wadhwani Foundation
+      - generic [ref=e197]: Handpicked experts across India
+      - generic [ref=e204]: Practical resources and live sessions
+      - generic [ref=e208]: Built for Indian small businesses

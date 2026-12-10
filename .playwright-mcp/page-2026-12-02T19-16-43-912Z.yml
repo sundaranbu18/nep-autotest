@@ -1,0 +1,117 @@
+- generic [ref=e1574]:
+  - generic [ref=e1575]:
+    - img "Wadhwani Foundation" [ref=e1576] [cursor=pointer]
+    - navigation [ref=e1577]:
+      - button "Home" [ref=e1578] [cursor=pointer]
+      - button "Expert Connect" [ref=e1583] [cursor=pointer]
+      - button "Buyers" [ref=e1591] [cursor=pointer]
+      - button "Knowledge library" [ref=e1594] [cursor=pointer]
+      - button "More" [ref=e1602] [cursor=pointer]
+    - button "PK" [ref=e1611] [cursor=pointer]
+  - generic [ref=e1616]:
+    - button "Back" [ref=e1618] [cursor=pointer]
+    - generic [ref=e1621]:
+      - generic [ref=e1624]:
+        - generic [ref=e1626]:
+          - heading "Padmananda Kaleli" [level=1] [ref=e1627]
+          - generic [ref=e1628]: Karnataka, Andhra Pradesh, Maharashtra
+        - generic [ref=e1633]: Accepted
+      - generic [ref=e1637]:
+        - generic [ref=e1638]:
+          - region "Buyer contact" [ref=e1639]:
+            - heading "Buyer contact" [level=2] [ref=e1640]
+            - paragraph [ref=e1643]: Your request was accepted — reach out to the buyer directly.
+            - generic [ref=e1644]:
+              - generic [ref=e1645]:
+                - term [ref=e1646]: Contact person
+                - definition [ref=e1651]: Ajay TG — Head, Domestic Business
+              - generic [ref=e1652]:
+                - term [ref=e1653]: Phone
+                - definition [ref=e1657]:
+                  - link "+91 40 2790 6577" [ref=e1658] [cursor=pointer]:
+                    - /url: tel:+914027906577
+              - generic [ref=e1659]:
+                - term [ref=e1660]: Email
+                - definition [ref=e1665]:
+                  - link "p1.k@yopmail.com" [ref=e1666] [cursor=pointer]:
+                    - /url: mailto:p1.k@yopmail.com
+          - generic [ref=e1667]:
+            - generic [ref=e1668]:
+              - generic [ref=e1669]:
+                - heading "Pomegranate" [level=2] [ref=e1670]
+                - generic [ref=e1671]:
+                  - generic [ref=e1672]: "Variety:"
+                  - generic [ref=e1673]: Bhagwa preferred; Ruby accepted
+              - paragraph [ref=e1674]: "Processing-grade fruit. What matters is what is inside: aril colour, sweetness and recovery. Skin appearance is secondary."
+            - img "Pomegranate" [ref=e1676]
+          - generic [ref=e1677]:
+            - heading "Certifications and compliance requirements" [level=2] [ref=e1678]
+            - generic [ref=e1679]:
+              - generic [ref=e1680]:
+                - checkbox "FSSAI" [checked] [disabled] [ref=e1681]
+                - generic [ref=e1684]: FSSAI
+              - generic [ref=e1685]:
+                - checkbox "GST" [checked] [disabled] [ref=e1686]
+                - generic [ref=e1689]: GST
+              - generic [ref=e1690]:
+                - checkbox "Organic Certificate" [checked] [disabled] [ref=e1691]
+                - generic [ref=e1694]: Organic Certificate
+              - generic [ref=e1695]:
+                - checkbox "Photo" [checked] [disabled] [ref=e1696]
+                - generic [ref=e1699]: Photo
+              - generic [ref=e1700]:
+                - checkbox "Video" [checked] [disabled] [ref=e1701]
+                - generic [ref=e1704]: Video
+              - generic [ref=e1705]:
+                - checkbox "Lab Report" [checked] [disabled] [ref=e1706]
+                - generic [ref=e1709]: Lab Report
+          - generic [ref=e1710]:
+            - generic [ref=e1711]:
+              - heading "Delivery Address" [level=2] [ref=e1712]
+              - generic [ref=e1714]:
+                - generic [ref=e1715]: Location 1
+                - generic [ref=e1716]: "Sam Agri processing facility, Bengaluru. POC: Head – Domestic Business. (Map pin to be added)"
+            - generic [ref=e1717]:
+              - heading "Billing Address" [level=2] [ref=e1718]
+              - generic [ref=e1719]: PQR, BLR 29XXXXXXXXXX1ZX
+          - generic [ref=e1721]:
+            - heading "Other T&Cs" [level=2] [ref=e1722]
+            - paragraph [ref=e1723]: "\"• The buyer's spray chart is binding for the 45 days before harvest. A plot that departs from it is out for the season. • Grading happens at the buyer's point, with the FPO representative present. • Payment is on graded weight. The FPO should expect 55–65% of what it loads to make the export grade.\""
+        - complementary [ref=e1725]:
+          - generic [ref=e1726]:
+            - generic [ref=e1727]:
+              - heading "MOQ" [level=3] [ref=e1731]
+              - generic [ref=e1732]: 2 MT per lot
+            - generic [ref=e1733]:
+              - heading "Procurement date" [level=3] [ref=e1737]
+              - generic [ref=e1738]: 1 Dec - 31 May 2027
+          - separator [ref=e1739]
+          - generic [ref=e1740]:
+            - heading "Quality Parameters" [level=3] [ref=e1745]
+            - generic [ref=e1746]:
+              - paragraph [ref=e1747]: "\"• Aril recovery below 55% → price adjusted pro-rata to actual recovery"
+              - paragraph [ref=e1748]: lot not rejected • Internal rot above 3% of the lot → lot rejected • Split fruit → accepted up to 10% of the lot
+              - paragraph [ref=e1749]: beyond that deducted on weight • Soft or over-mature fruit → removed at unloading and not paid for • Residue above limit → lot rejected"
+          - separator [ref=e1750]
+          - generic [ref=e1751]:
+            - generic [ref=e1752]:
+              - generic [aria-hidden] [ref=e1753]: ₹
+              - heading "Payment Terms" [level=3] [ref=e1754]
+            - generic [ref=e1755]:
+              - generic [ref=e1756]:
+                - generic [ref=e1757]: Advance
+                - generic [ref=e1758]: 50% on receipt and QC clearance; balance within 15 days
+              - generic [ref=e1759]:
+                - generic [ref=e1760]: Credit Days
+                - generic [ref=e1761]: 5 days
+          - separator [ref=e1762]
+          - generic [ref=e1763]:
+            - heading "Sourcing States" [level=3] [ref=e1768]
+            - list [ref=e1769]:
+              - listitem [ref=e1770]: Karnataka
+              - listitem [ref=e1771]: Andhra Pradesh
+              - listitem [ref=e1772]: Maharashtra
+          - separator [ref=e1773]
+          - generic [ref=e1774]:
+            - heading "Pickup Feasibility Locations" [level=3] [ref=e1781]
+            - paragraph [ref=e1782]: Vijayapura, Bagalkot, Chitradurga, Ballari, Koppal

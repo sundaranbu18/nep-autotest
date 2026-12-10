@@ -1,0 +1,1 @@
+{"uuid": "a17e3c02-42dc-4aea-898f-0b419fb4c35e", "befores": [{"name": "pytestbdd_stepdef_when_FPO user saves the profile once", "status": "passed", "start": 1796905529133, "stop": 1796905529134}], "afters": [{"name": "pytestbdd_stepdef_when_FPO user saves the profile once::<lambda>", "start": 1796905693592}], "start": 1796905529133, "stop": 1796905693592}

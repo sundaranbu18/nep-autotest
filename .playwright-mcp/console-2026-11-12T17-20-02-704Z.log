@@ -1,0 +1,13 @@
+[     964ms] [LOG] i18next: languageChanged en @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[     964ms] [LOG] i18next: initialized {debug: true, initImmediate: true, ns: Array(1), defaultNS: nen, fallbackLng: Array(1)} @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[    1125ms] [LOG] code IN @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[    1126ms] [LOG] i18next: languageChanged en @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[    1393ms] [LOG] code IN @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[   35629ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://devapi.nep.wadhwanifoundation.org/api/v1/moduleservice/moodle/users/courses/dashboard:1
+[   35834ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://devapi.nep.wadhwanifoundation.org/api/v1/moduleservice/moodle/users/courses/dashboard:1
+[   35866ms] [LOG] i18next: languageChanged en @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[   36010ms] [LOG] Moodle cookies cleared @ https://dev.wadhwanientrepreneur.ai/assets/index-4ZerKtTD.js:2
+[ 3693589ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://b.clarity.ms/collect:1
+[36908925ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://devapi.nep.wadhwanifoundation.org/api/v1/moduleservice/moodle/session?email=siya.k%40yopmail.com:1
+[36912424ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://b.clarity.ms/collect:1
+[36920476ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://b.clarity.ms/collect:1

@@ -1,0 +1,111 @@
+- generic [ref=e938]:
+  - generic [ref=e939]:
+    - img "Wadhwani Foundation" [ref=e1222] [cursor=pointer]
+    - navigation [ref=e941]:
+      - button "Home" [ref=e1223] [cursor=pointer]
+      - button "Expert Connect" [ref=e1224] [cursor=pointer]
+      - button "Buyers" [ref=e1225] [cursor=pointer]
+      - button "Knowledge library" [ref=e1226] [cursor=pointer]
+      - button "More" [ref=e1227] [cursor=pointer]
+    - button "PK" [ref=e1228] [cursor=pointer]
+  - generic [ref=e980]:
+    - button "Back" [ref=e1229] [cursor=pointer]
+    - generic [ref=e985]:
+      - generic [ref=e988]:
+        - generic [ref=e990]:
+          - heading "Priya K" [level=1] [ref=e1230]
+          - generic [ref=e992]: Karnataka, Maharashtra, Telangana, Andhra Pradesh
+          - generic [ref=e997]: You sent a request on 2 Dec 2026
+        - button "Send connection request" [active] [ref=e1231] [cursor=pointer]
+      - generic [ref=e999]:
+        - generic [ref=e1000]:
+          - generic [ref=e1001]:
+            - generic [ref=e1002]:
+              - generic [ref=e1003]:
+                - heading "Pomegranate" [level=2] [ref=e1232]
+                - generic [ref=e1005]:
+                  - generic [ref=e1006]: "Variety:"
+                  - generic [ref=e1007]: Bhagwa preferred; Kesar and Ganesh accepted into the lower grades
+              - paragraph [ref=e1008]: All grades are bought and sorted at the buyer's collection centre. The FPO does not have to pre-grade.
+            - img "Pomegranate" [ref=e1233]
+          - generic [ref=e1011]:
+            - heading "Certifications and compliance requirements" [level=2] [ref=e1234]
+            - generic [ref=e1013]:
+              - generic [ref=e1014]:
+                - checkbox "FSSAI" [checked] [disabled] [ref=e1235]
+                - generic [ref=e1018]: FSSAI
+              - generic [ref=e1019]:
+                - checkbox "GST" [checked] [disabled] [ref=e1236]
+                - generic [ref=e1023]: GST
+              - generic [ref=e1024]:
+                - checkbox "Organic Certificate" [checked] [disabled] [ref=e1237]
+                - generic [ref=e1028]: Organic Certificate
+              - generic [ref=e1029]:
+                - checkbox "Photo" [checked] [disabled] [ref=e1238]
+                - generic [ref=e1033]: Photo
+              - generic [ref=e1034]:
+                - checkbox "Video" [checked] [disabled] [ref=e1239]
+                - generic [ref=e1038]: Video
+              - generic [ref=e1039]:
+                - checkbox "Lab Report" [checked] [disabled] [ref=e1240]
+                - generic [ref=e1043]: Lab Report
+          - generic [ref=e1044]:
+            - generic [ref=e1045]:
+              - heading "Delivery Address" [level=2] [ref=e1241]
+              - generic [ref=e1048]:
+                - generic [ref=e1049]: Location 1
+                - generic [ref=e1050]: Vegrow collection centre, Vijayapura. (Map pin to be added)
+            - generic [ref=e1051]:
+              - heading "Billing Address" [level=2] [ref=e1242]
+              - generic [ref=e1053]: RST, BLR 29XXXXXXXXXX1ZX [placeholder — to be collected]
+          - generic [ref=e1055]:
+            - heading "Other T&Cs" [level=2] [ref=e1243]
+            - paragraph [ref=e1057]: "\"• Rate card is published daily and changes with the market; the FPO should confirm the rate on the morning of dispatch. • Grading is final at the collection centre. • No certification needed, which also means no premium.\""
+        - complementary [ref=e1059]:
+          - generic [ref=e1060]:
+            - generic [ref=e1061]:
+              - heading "MOQ" [level=3] [ref=e1244]
+              - generic [ref=e1066]: 1 MT per lot — the smallest of the three, deliberately
+            - generic [ref=e1067]:
+              - heading "Procurement date" [level=3] [ref=e1245]
+              - generic [ref=e1072]: 13 Oct - 31 Oct 2026
+          - separator [ref=e1073]
+          - generic [ref=e1074]:
+            - heading "Quality Parameters" [level=3] [ref=e1246]
+            - generic [ref=e1080]:
+              - generic [ref=e1081]:
+                - generic [ref=e1082]: "\"• Grade A"
+                - generic [ref=e1083]: 250 g and above
+              - generic [ref=e1084]:
+                - generic [ref=e1085]: Grade B
+                - generic [ref=e1086]: 180–250 g
+              - generic [ref=e1087]:
+                - generic [ref=e1088]: Grade C
+                - generic [ref=e1089]: "below 180 g — each grade priced separately on the day's rate card • Freshness: picked within the last 48 hours • Soft"
+              - generic [ref=e1090]:
+                - generic [ref=e1091]: Shrivelled or rotten fruit
+                - generic [ref=e1092]: "not accepted • Skin cracks: under 10% of the fruit surface • No specific Brix or certification requirement\""
+          - separator [ref=e1093]
+          - generic [ref=e1094]:
+            - generic [ref=e1095]:
+              - generic [aria-hidden] [ref=e1096]: ₹
+              - heading "Payment Terms" [level=3] [ref=e1247]
+            - generic [ref=e1098]:
+              - generic [ref=e1099]:
+                - generic [ref=e1100]: Advance
+                - generic [ref=e1101]: T+3 days from grading — fastest of the three buyers
+              - generic [ref=e1102]:
+                - generic [ref=e1103]: Credit Days
+                - generic [ref=e1104]: 5 days
+          - separator [ref=e1105]
+          - generic [ref=e1106]:
+            - heading "Sourcing States" [level=3] [ref=e1248]
+            - list [ref=e1112]:
+              - listitem [ref=e1113]: Karnataka
+              - listitem [ref=e1114]: Maharashtra
+              - listitem [ref=e1115]: Telangana
+              - listitem [ref=e1116]: Andhra Pradesh
+          - separator [ref=e1117]
+          - generic [ref=e1118]:
+            - heading "Pickup Feasibility Locations" [level=3] [ref=e1249]
+            - paragraph [ref=e1126]: Vijayapura, Bagalkot, Ballari, Koppal, Chitradurga, Raichur

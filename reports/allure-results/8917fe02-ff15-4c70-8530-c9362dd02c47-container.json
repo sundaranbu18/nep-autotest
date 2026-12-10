@@ -1,0 +1,1 @@
+{"uuid": "f0487ff6-3d49-4c51-8450-4e70a8cd8739", "befores": [{"name": "pytestbdd_stepdef_then_buyer search criteria should be cleared", "status": "passed", "start": 1796402317783, "stop": 1796402317783}], "afters": [{"name": "pytestbdd_stepdef_then_buyer search criteria should be cleared::<lambda>", "start": 1796402371587}], "start": 1796402317783, "stop": 1796402371587}

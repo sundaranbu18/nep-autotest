@@ -1,0 +1,36 @@
+- generic [ref=e258]:
+  - generic [ref=e259]:
+    - img "Wadhwani Foundation" [ref=e260] [cursor=pointer]
+    - navigation [ref=e261]:
+      - button "Home" [ref=e262] [cursor=pointer]
+      - button "Expert Connect" [ref=e267] [cursor=pointer]
+      - button "Service Providers" [ref=e275] [cursor=pointer]
+      - button "Knowledge library" [ref=e278] [cursor=pointer]
+      - button "More" [ref=e286] [cursor=pointer]
+    - button "PK" [ref=e295] [cursor=pointer]
+  - generic [ref=e299]:
+    - generic [ref=e300] [cursor=pointer]
+    - generic [ref=e303]:
+      - generic [ref=e304]:
+        - heading "My Profile" [level=1] [ref=e305]
+        - paragraph [ref=e306]: Update your profile information and language preferences.
+      - generic [ref=e307]:
+        - generic [ref=e309]:
+          - textbox "Enter first name": pratibha-46
+        - generic [ref=e311]:
+          - textbox "Enter last name": kaleli
+        - generic [ref=e313]:
+          - textbox "Email": siya.k@yopmail.com
+        - button "India" [ref=e316] [cursor=pointer]
+        - generic [ref=e321]:
+          - button "Toggle country code dropdown" [disabled] [ref=e323] [cursor=pointer]:
+            - generic [ref=e324]: "+91"
+          - textbox "Enter mobile number" [ref=e328]: "4600046000"
+        - button "Startup" [ref=e331] [cursor=pointer]
+        - button "Pre-revenue" [ref=e337] [cursor=pointer]
+        - textbox "Enter your company name" [ref=e343]: QA
+        - button "1–9" [ref=e346] [cursor=pointer]
+        - textbox "Briefly describe your products and services" [ref=e350]: clothing
+        - button "English" [ref=e353] [cursor=pointer]
+        - button "Save Profile" [ref=e357] [cursor=pointer]
+        - button "Delete Context" [ref=e358] [cursor=pointer]

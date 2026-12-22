@@ -24,8 +24,10 @@ from importlib.metadata import version
 from pathlib import Path
 
 import pytest
+from playwright.sync_api import Page
 
 from config.settings import ROOT_DIR, SETTINGS
+from utils.helpers import show_running_step
 
 TEMPLATE = Path(__file__).with_name("dashboard_template.html")
 ROLES = {
@@ -60,16 +62,45 @@ def pytest_configure(config: pytest.Config) -> None:
 
 
 # ----- recorded in the test process ------------------------------------------
+def _scenario_pages(request: pytest.FixtureRequest) -> list[Page]:
+    funcargs = getattr(request.node, "funcargs", {})
+    candidates = list(funcargs.values())
+    state = funcargs.get("scenario_state")
+    if isinstance(state, dict):
+        candidates.extend(state.values())
+
+    pages: dict[int, Page] = {}
+    for value in candidates:
+        if isinstance(value, Page) and not value.is_closed():
+            pages[id(value)] = value
+    return list(pages.values())
+
+
+def _highlight_step(request, feature, scenario, step) -> None:
+    if not SETTINGS.highlight:
+        return
+    label = f"{step.keyword.strip()} {step.name}"
+    for page in _scenario_pages(request):
+        show_running_step(page, feature.name, scenario.name, label)
+
+
 def pytest_bdd_before_scenario(request, feature, scenario) -> None:
-    request.node.stash[_STEPS] = {"done": 0, "current": ""}
+    request.node.stash[_STEPS] = {
+        "done": 0,
+        "current": "",
+        "feature": feature.name,
+        "scenario": scenario.name,
+    }
 
 
 def pytest_bdd_before_step(request, feature, scenario, step, step_func) -> None:
     request.node.stash[_STEPS]["current"] = f"{step.keyword} {step.name}"
+    _highlight_step(request, feature, scenario, step)
 
 
 def pytest_bdd_after_step(request, feature, scenario, step, step_func, step_func_args) -> None:
     request.node.stash[_STEPS]["done"] += 1
+    _highlight_step(request, feature, scenario, step)
 
 
 _STEPS = pytest.StashKey[dict]()

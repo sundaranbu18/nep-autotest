@@ -7,7 +7,7 @@ localStorage, which holds the redux-persisted auth tokens) is saved under
 browser context from the file. The file is reused for
 ``NEP_AUTH_STATE_TTL_MINUTES`` so local reruns skip login entirely.
 
-Login itself is still covered end to end by ``features/auth/login.feature``.
+Login itself is still covered end to end by ``features/common/auth/login.feature``.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ import pytest
 from playwright.sync_api import Browser
 
 from config.settings import SETTINGS, Persona
-from pages.auth.login_page import LoginPage
+from pages.common.login_page import LoginPage
 
 
 class AuthManager:

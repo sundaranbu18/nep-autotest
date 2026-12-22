@@ -15,8 +15,8 @@ from pytest_bdd import given, parsers, then, when
 
 from config.settings import SETTINGS
 from core.viewports import MOBILE_VIEWPORT
-from pages.chat.chat_pages import ConversationSidebar
-from pages.components.app_shell import AppShell
+from pages.common.chat_pages import ConversationSidebar
+from pages.common.app_shell import AppShell
 
 
 # ----- who is the user -------------------------------------------------------

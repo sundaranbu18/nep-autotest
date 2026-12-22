@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEP Liftoff QA Dashboard ({{env}})</title>
+<style>
+  :root { --brand:#C8102E; --accent:#F47920; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:#0F172A; background:#F1F5F9; }
+  header { background:linear-gradient(110deg,var(--brand),#9e0c24); color:#fff; padding:22px 32px; display:flex;
+           align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+  header .brand { display:flex; align-items:center; gap:14px; }
+  header .logo { width:46px;height:46px;border-radius:10px;background:#fff;color:var(--brand);font-weight:800;
+                 display:flex;align-items:center;justify-content:center;font-size:20px; }
+  header h1 { margin:0; font-size:20px; }
+  header .sub { opacity:.85; font-size:13px; margin-top:2px; }
+  .badges { display:flex; gap:8px; flex-wrap:wrap; }
+  .badge { background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.35); padding:6px 12px;
+           border-radius:999px; font-size:12px; font-weight:600; }
+  .badge.health { background:#DC2626; border-color:transparent; }
+  main { max-width:1180px; margin:0 auto; padding:24px 18px 60px; }
+  section { background:#fff; border:1px solid #E2E8F0; border-radius:14px; padding:20px 22px; margin:18px 0;
+            box-shadow:0 1px 2px rgba(15,23,42,.04); }
+  section h2 { margin:0 0 4px; font-size:16px; }
+  section .desc { color:#64748B; font-size:12.5px; margin:0 0 16px; }
+  .dash-tip { background:#FFF7ED; border:1px solid #FED7AA; color:#9A3412; padding:12px 16px;
+              border-radius:10px; font-size:13px; margin:0 0 4px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px; }
+  .kpi { background:#F8FAFC; border:1px solid #E2E8F0; border-radius:12px; padding:16px; text-align:center; }
+  .kpi-val { font-size:28px; font-weight:800; line-height:1; }
+  .kpi-lbl { font-size:12px; color:#64748B; margin-top:6px; text-transform:uppercase; letter-spacing:.04em; }
+  .kpi-sub { font-size:11px; color:#94A3B8; margin-top:4px; }
+  a.kpi-link { text-decoration:none; color:inherit; display:block; cursor:pointer;
+               transition:box-shadow .15s, transform .15s; }
+  a.kpi-link:hover { box-shadow:0 6px 16px rgba(15,23,42,.14); transform:translateY(-2px); }
+  a.kpi-link.active { outline:2px solid var(--accent); outline-offset:1px; }
+  .persona-tabs { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; }
+  .persona-tab { border:1px solid #E2E8F0; background:#fff; color:#475569; padding:6px 14px;
+                 border-radius:18px; font-size:12px; font-weight:700; cursor:pointer; transition:all .12s; }
+  .persona-tab:hover { border-color:var(--accent); color:#C2540C; }
+  .persona-tab.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .filter-bar { display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap; }
+  .filter-btn { border:1px solid #E2E8F0; background:#fff; color:#475569; padding:6px 14px;
+                border-radius:18px; font-size:12px; font-weight:700; cursor:pointer; transition:all .12s; }
+  .filter-btn:hover { border-color:var(--accent); color:#C2540C; }
+  .filter-btn.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+  a.mod-link { color:var(--brand); text-decoration:none; font-weight:600; cursor:pointer; }
+  a.mod-link:hover { text-decoration:underline; }
+  a.mod-link.active { color:var(--accent); }
+  .charts { display:grid; grid-template-columns:220px 1fr; gap:24px; align-items:center; }
+  @media(max-width:720px){ .charts{grid-template-columns:1fr;} }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; margin-top:10px; font-size:12.5px; color:#475569; }
+  .lg i { display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px; }
+  .bars { display:flex; flex-direction:column; gap:9px; }
+  .barrow { display:grid; grid-template-columns:160px 1fr 46px; gap:10px; align-items:center; font-size:12.5px; }
+  .barlabel { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:#334155; }
+  .bartrack { display:flex; height:16px; border-radius:8px; overflow:hidden; background:#EEF2F7; }
+  .bartrack span { display:block; height:100%; }
+  .barpct { text-align:right; font-weight:700; color:#334155; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media(max-width:720px){ .grid2{grid-template-columns:1fr;} }
+  .info-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1px; background:#E2E8F0;
+               border:1px solid #E2E8F0; border-radius:10px; overflow:hidden; }
+  .info-cell { background:#fff; padding:12px 14px; display:flex; flex-direction:column; gap:3px; }
+  .info-k { font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:#94A3B8; }
+  .info-v { font-size:13.5px; font-weight:600; word-break:break-word; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th,td { text-align:left; padding:9px 11px; border-bottom:1px solid #EEF2F7; }
+  thead th { background:#F8FAFC; color:#475569; font-size:11.5px; text-transform:uppercase; letter-spacing:.03em; position:sticky; top:0; }
+  .pivot thead th { background:var(--brand); color:#fff; }
+  td.ok { color:#16A34A; font-weight:700; }
+  td.bad { color:#DC2626; font-weight:700; }
+  td.warn { color:#F59E0B; font-weight:700; }
+  .pivots { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media(max-width:820px){ .pivots{grid-template-columns:1fr;} }
+  .pivots h3 { font-size:13px; margin:0 0 8px; color:#334155; }
+  .scroll { max-height:520px; overflow:auto; border:1px solid #EEF2F7; border-radius:10px; }
+  .pill { padding:2px 9px; border-radius:999px; font-size:11px; font-weight:700; color:#fff; }
+  .pill-passed { background:#16A34A; } .pill-failed { background:#DC2626; }
+  .pill-broken { background:#F59E0B; } .pill-skipped { background:#94A3B8; } .pill-known { background:#6A4FB3; }
+  tr.r-failed td, tr.r-broken td { background:#FEF2F2; }
+  .failcard { border:1px solid #FEE2E2; border-radius:10px; margin:10px 0; background:#fff; }
+  .failcard summary { cursor:pointer; padding:12px 14px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .tag { background:#F1F5F9; color:#475569; font-size:11px; padding:2px 8px; border-radius:6px; }
+  .tag-cat { background:#FEF3C7; color:#92400E; }
+  .fail-body { padding:0 14px 14px; }
+  .fail-meta { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:6px 0 12px; }
+  @media(max-width:640px){ .fail-meta{grid-template-columns:1fr;} }
+  .trace { background:#0F172A; color:#E2E8F0; font-size:11.5px; padding:12px; border-radius:8px; overflow:auto; max-height:280px; white-space:pre-wrap; }
+  .shot-link { color:var(--brand); font-weight:600; text-decoration:none; }
+  .shot-wrap { display:flex; flex-direction:column; gap:6px; margin:4px 0 12px; }
+  .shot-img { max-width:100%; border:1px solid #E2E8F0; border-radius:8px; display:block;
+              box-shadow:0 2px 6px rgba(15,23,42,.08); }
+  .muted { color:#94A3B8; }
+  footer { text-align:center; color:#94A3B8; font-size:12px; padding:20px; }
+</style></head>
+<body>
+<header>
+  <div class="brand"><div class="logo"><svg viewBox="0 0 100 78" width="40" height="31" role="img" aria-label="Wadhwani Foundation">
+  <!-- outer (lightest) blades -->
+  <polygon points="50,66 74,30 82,37" fill="#F9A04A"/>
+  <polygon points="50,66 26,30 18,37" fill="#F9A04A"/>
+  <!-- mid blades -->
+  <polygon points="50,66 66,21 72,26" fill="#F47920"/>
+  <polygon points="50,66 34,21 28,26" fill="#F47920"/>
+  <!-- inner orange blades -->
+  <polygon points="50,66 58,15 63,18" fill="#E2591C"/>
+  <polygon points="50,66 42,15 37,18" fill="#E2591C"/>
+  <!-- central red blades (open book) -->
+  <polygon points="50,66 52,12 57,14" fill="#C8102E"/>
+  <polygon points="50,66 48,12 43,14" fill="#C8102E"/>
+</svg></div>
+    <div><h1>NEP Liftoff · QA Automation Execution Dashboard</h1>
+      <div class="sub">Web automation · {{now}}</div></div></div>
+  <div class="badges"><span class="badge">NEP Liftoff</span><span class="badge">ENV: {{env}}</span></div>
+</header>
+<main>
+  <p class="dash-tip"><b>Tip:</b> click a KPI card, user tab or module name to filter the detailed results in section 7. <b>Total Tests</b> or <b>Reset filters</b> clears all filters.</p>
+  <section>
+    <h2>1 · Executive Dashboard</h2>
+    <p class="desc">Pass % counts executed tests only: skipped tests and known app issues are left out.</p>
+    <div class="kpis">{{kpis}}</div>
+    <div class="persona-tabs">{{tabs}}</div>
+  </section>
+  <section>
+    <h2>Result Distribution</h2>
+    <p class="desc">Results by user type.</p>
+    <div class="charts"><div style="text-align:center">{{donut}}</div>
+      <div><div class="bars">{{role_bars}}</div><div class="legend">{{legend}}</div></div></div>
+  </section>
+  <section>
+    <h2>2 · Execution Information</h2>
+    <p class="desc">Where and how this run executed.</p>
+    <div class="info-grid">{{info}}</div>
+  </section>
+  <section>
+    <h2>3 · Test Accounts</h2>
+    <p class="desc">Phone numbers and OTPs are left out on purpose.</p>
+    <table><thead><tr><th>Persona</th><th>Account type</th><th>Status</th></tr></thead><tbody>{{personas}}</tbody></table>
+  </section>
+  <section>
+    <h2>4 · Module Coverage Summary</h2>
+    <p class="desc">Click a module name to filter section 7.</p>
+    <div style="overflow-x:auto"><table><thead><tr><th>Module</th><th>Total</th><th>Test steps</th><th>Passed</th><th>Failed</th><th>Error</th><th>Known issue</th><th>Skipped</th><th>Pass %</th></tr></thead><tbody>{{modules}}</tbody></table></div>
+  </section>
+  <section>
+    <h2>5 · Results by User Type</h2>
+    <p class="desc">The same totals for each kind of user.</p>
+    <div style="overflow-x:auto"><table class="pivot"><thead><tr><th>User</th><th>Total</th><th>Test steps</th><th>Passed</th><th>Failed</th><th>Error</th><th>Known issue</th><th>Skipped</th><th>Pass %</th></tr></thead><tbody>{{users}}</tbody></table></div>
+  </section>
+  <section>
+    <h2>6 · Trends and Failure Categories</h2>
+    <p class="desc">Pass % of the last 30 runs on this machine. Runs may have covered different tests.</p>
+    <div class="grid2"><div>{{trend}}</div>
+      <div><table><thead><tr><th>Failure category</th><th>Count</th></tr></thead><tbody>{{categories}}</tbody></table></div></div>
+  </section>
+  <section id="detailed">
+    <h2>7 · Detailed Test Execution</h2>
+    <p class="desc">Every scenario with its status, steps, time and result.</p>
+    <div class="filter-bar"><button class="filter-btn" data-action="status" data-value="all">All</button>{{filters}}<button class="filter-btn" data-action="reset" data-value="">Reset filters</button></div>
+    <div class="scroll"><table id="exec-table"><thead><tr><th>#</th><th>Test name</th><th>User</th><th>Module</th><th>Status</th><th>Steps</th><th>Time</th><th>Result</th></tr></thead><tbody>{{rows}}</tbody></table></div>
+  </section>
+  <section>
+    <h2>8 · Failure Analysis</h2>
+    <p class="desc">Each failure with its step, reason, screenshot and traceback.</p>
+    {{failures}}
+  </section>
+</main>
+<footer>Generated by the NEP Liftoff automation suite · {{now}}</footer>
+<script>
+  // Single filter state shared by KPI cards, persona tabs, module links, and
+  // the explicit filter bar in section 7 — all use data-action/data-value
+  // attributes and are wired up here via event delegation, so no inline
+  // onclick handlers are needed (avoids escaping issues with module/persona
+  // names that may contain quotes or special characters).
+  var DASH_FILTER = { status: 'all', role: 'all', module: null };
+
+  function applyFilter() {
+    var rows = document.querySelectorAll('#exec-table tbody tr');
+    rows.forEach(function (r) {
+      var st = r.getAttribute('data-status');
+      var role = r.getAttribute('data-role');
+      var mod = r.getAttribute('data-module');
+      var okStatus = DASH_FILTER.status === 'all' || st === DASH_FILTER.status;
+      var okRole = DASH_FILTER.role === 'all' || role === DASH_FILTER.role;
+      var okModule = !DASH_FILTER.module || mod === DASH_FILTER.module;
+      r.style.display = (okStatus && okRole && okModule) ? '' : 'none';
+    });
+    document.querySelectorAll('[data-action="status"]').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-value') === DASH_FILTER.status);
+    });
+    document.querySelectorAll('[data-action="role"]').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-value') === DASH_FILTER.role);
+    });
+    document.querySelectorAll('[data-action="module"]').forEach(function (el) {
+      el.classList.toggle('active', !!DASH_FILTER.module && el.getAttribute('data-value') === DASH_FILTER.module);
+    });
+  }
+
+  function resetFilters() {
+    DASH_FILTER = { status: 'all', role: 'all', module: null };
+    applyFilter();
+  }
+
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-action]');
+    if (!el) return;
+    e.preventDefault();
+    var action = el.getAttribute('data-action');
+    var value = el.getAttribute('data-value');
+    if (action === 'reset') {
+      resetFilters();
+    } else if (action === 'status') {
+      if (value === 'all') { resetFilters(); }
+      else { DASH_FILTER.status = value; applyFilter(); }
+    } else if (action === 'role') {
+      DASH_FILTER.role = value;
+      applyFilter();
+    } else if (action === 'module') {
+      DASH_FILTER.module = (DASH_FILTER.module === value) ? null : value;
+      applyFilter();
+    }
+    var target = document.getElementById('detailed');
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  document.addEventListener('DOMContentLoaded', applyFilter);
+</script>
+</body></html>

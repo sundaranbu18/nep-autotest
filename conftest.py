@@ -20,6 +20,7 @@ from core.auth import AuthManager
 from utils.helpers import capture_screenshot
 
 FEATURES_DIR = ROOT_DIR / "features"
+pytest_plugins = ["core.dashboard"]  # writes reports/dashboard.html
 from core.viewports import DESKTOP_VIEWPORT
 
 
@@ -51,15 +52,15 @@ def pytest_report_header(config: pytest.Config) -> list[str]:
 
 
 SHARED_ACCOUNT_JOURNEYS = (
-    "fpo/test_fpo_dashboard.py",
-    "fpo/test_fpo_buyers.py",
-    "fpo/test_buyers.py",
-    "fpo/test_fpo_my_profile.py",
-    "community/test_fpo_community_network.py",
+    "fpo_user/dashboard/test_fpo_dashboard.py",
+    "fpo_user/buyers/test_fpo_buyers.py",
+    "fpo_user/buyers/test_buyers.py",
+    "fpo_user/profile/test_fpo_my_profile.py",
+    "fpo_user/community/test_fpo_community_network.py",
     # Connect/withdraw scenarios here pick the same founders (e.g. the
     # designated test profile) as the community journey above.
-    "community/test_community.py",
-    "profile/test_my_profile.py",
+    "fpo_user/community/test_community.py",
+    "fpo_user/profile/test_my_profile.py",
 )
 
 
@@ -196,7 +197,8 @@ def pytest_runtest_makereport(item: pytest.Item, call):
     }
     for index, page in enumerate(pages.values()):
         try:
-            path = capture_screenshot(page, f"{item.name}-{index}")
+            path = capture_screenshot(page, f"{item.path.stem}-{item.name}-{index}")
+            report.user_properties.append(("screenshot", str(path)))
             allure.attach.file(
                 str(path),
                 name=f"Failure screenshot ({page.url})",

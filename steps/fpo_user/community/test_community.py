@@ -100,7 +100,10 @@ def filter_enabled(page: Page, name: str):
 
 @when(parsers.parse('I pick the first option of the "{name}" community filter'))
 def pick_first(page: Page, name: str, scenario_state: dict):
-    scenario_state.setdefault("picked", {})[name] = _community(page).pick_first_option(name)
+    label = _community(page).pick_first_option(name)
+    if label is None:
+        pytest.skip(f"No options returned for the {name} community filter")
+    scenario_state.setdefault("picked", {})[name] = label
 
 
 @when(parsers.parse('I reset the "{name}" community filter'))

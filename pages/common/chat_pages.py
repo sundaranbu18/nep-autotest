@@ -63,10 +63,6 @@ class ChatPage(BasePage):
         return self.page.locator(".venture-box-voice-button")
 
     @property
-    def title(self) -> Locator:
-        return self.page.locator(".chat-title")
-
-    @property
     def user_messages(self) -> Locator:
         return self.page.locator(".user-message-container[data-turn-id] .user-message-text")
 
@@ -153,7 +149,7 @@ class ConversationSidebar(BasePage):
         expect(self.root).to_have_class(re.compile(r"\bdesktop-closed\b"))
 
     def open_entry(self, label: str) -> None:
-        """Click a rail entry (New chat, Goals and Roadmap, ...), expanded or collapsed."""
+        """Click a rail entry (New chat, Personalised Growth Roadmap, ...)."""
         expect(self.root).to_be_visible()
         target = self.root.get_by_role("button", name=re.compile(rf"^{re.escape(label)}", re.I))
         self.click(target.first)

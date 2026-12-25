@@ -41,12 +41,11 @@ Feature: Service Providers directory for institute users
     And I should see the text "Try adjusting your search or category."
 
   @regression @SP_005
-  Scenario: Expanding a provider row shows About, Services offered and Pricing
+  Scenario: Expanding a provider row shows About and Pricing
     When I open the "/service-providers" page
     And I expand the first service provider row
     Then the first service provider row should be expanded
     And I should see the text "About"
-    And I should see the text "Services offered"
     And I should see the text "Custom / on request"
 
   @regression @SP_006

@@ -129,9 +129,11 @@ def url_unchanged(page: Page, scenario_state: dict):
     assert page.url == scenario_state["conversation_url"]
 
 
-@then(parsers.parse('the chat title should be "{title}"'))
-def chat_title(page: Page, title: str):
-    expect(ChatPage(page).title).to_have_text(title)
+@then(parsers.parse('the conversation titled "{title}" should be listed'))
+def conversation_listed(page: Page, title: str):
+    sidebar = ConversationSidebar(page)
+    sidebar.expect_history_loaded()
+    expect(sidebar.rows.filter(has_text=title).first).to_be_visible()
 
 
 @then("the chat composer should be ready")
@@ -153,11 +155,6 @@ def related(page: Page):
     chat = ChatPage(page)
     _skip_unless_offered(chat.related_questions, "related questions")
     chat.click(chat.related_questions.first)
-
-
-@when("I click the chat back button")
-def chat_back(page: Page):
-    page.locator(".chat-header .back-button").click()
 
 
 # ----- feedback --------------------------------------------------------------
@@ -256,6 +253,11 @@ def sidebar_collapsed(page: Page):
 @when("I expand the conversation sidebar")
 def expand_sidebar(page: Page):
     ConversationSidebar(page).expand()
+
+
+@when("I collapse the conversation sidebar")
+def collapse_sidebar(page: Page):
+    ConversationSidebar(page).collapse()
 
 
 @when(parsers.parse('I search conversations for "{text}"'))

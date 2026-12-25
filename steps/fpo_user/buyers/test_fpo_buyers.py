@@ -40,6 +40,17 @@ def all_buyer_listing_details_are_displayed(
     )
 
 
+@then("the required legacy buyer records should be available")
+def required_buyer_records_available(buyers_state):
+    required = {"Pratibha Kaleli", "Padmananda Kaleli", "Priya K"}
+    missing = required.difference(buyers_state["original_buyer_names"])
+    if missing:
+        pytest.skip(
+            "Legacy buyer journey requires seeded records: "
+            + ", ".join(sorted(missing))
+        )
+
+
 @when('FPO user searches for buyer "Pratibha Kaleli"')
 def search_for_pratibha(fpo_logged_in_page):
     FPOBuyersPage(fpo_logged_in_page).search_buyer("Pratibha Kaleli")

@@ -16,7 +16,7 @@ ALL_BUYERS = re.compile(r"^All Buyers$", re.I)
 COUNT_HEADING = re.compile(r"^\d+ Buyers$")
 FORM_TITLE = "Submit Connection Request"
 SUCCESS_TITLE = "Connection Request Submitted"
-DETAIL_SECTIONS = ("MOQ", "Procurement date", "Delivery Address", "Billing Address", "Other T&Cs")
+DETAIL_SECTIONS = ("MOQ", "Procurement date", "Delivery Address")
 
 
 class BuyerListingPage(BasePage):

@@ -21,7 +21,7 @@ class GoalsPage(BasePage):
         return title.locator("xpath=ancestor::*[.//button][1]")
 
     def expect_loaded(self) -> None:
-        self.expect_visible(self.heading("Goals & Roadmaps"))
+        self.expect_visible(self.heading("Personalised Growth Roadmap"))
         expect(self.page.locator('[aria-busy="true"]')).to_have_count(0, timeout=30_000)
 
     def has_goals(self) -> bool:

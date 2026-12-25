@@ -9,6 +9,7 @@ Feature: Buyers Page End-to-End Validation
     When FPO user navigates to the Buyers listing page
     Then Buyers listing page should be displayed
     And all buyer listing details should be displayed
+    And the required legacy buyer records should be available
 
     # 2. Buyers Search Functionality
     When FPO user searches for buyer "Pratibha Kaleli"

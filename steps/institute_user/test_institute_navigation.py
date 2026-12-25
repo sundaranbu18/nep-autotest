@@ -1,4 +1,4 @@
 from pytest_bdd import scenarios
 
-# All steps are generic (see tests/step_defs/conftest.py).
+# All steps are generic (see steps/conftest.py).
 scenarios("institute_user/navigation.feature")

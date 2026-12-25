@@ -19,6 +19,10 @@ from pages.common.chat_pages import ConversationSidebar
 from pages.common.app_shell import AppShell
 
 
+def _landing_for(persona: str) -> str:
+    return "/service-providers" if persona == "institute" else "/home"
+
+
 # ----- who is the user -------------------------------------------------------
 @given("I am a signed-out visitor", target_fixture="page")
 def signed_out_visitor(page: Page) -> Page:
@@ -27,7 +31,7 @@ def signed_out_visitor(page: Page) -> Page:
 
 @given(parsers.parse('I am logged in as the "{persona}" persona'), target_fixture="page")
 def logged_in_as(login_as, persona: str, scenario_state: dict) -> Page:
-    page = login_as(persona)
+    page = login_as(persona, landing=_landing_for(persona))
     scenario_state["page"] = page
     return page
 
@@ -37,7 +41,11 @@ def logged_in_as(login_as, persona: str, scenario_state: dict) -> Page:
     target_fixture="page",
 )
 def logged_in_as_mobile(login_as, persona: str, scenario_state: dict) -> Page:
-    page = login_as(persona, viewport=MOBILE_VIEWPORT)
+    page = login_as(
+        persona,
+        viewport=MOBILE_VIEWPORT,
+        landing=_landing_for(persona),
+    )
     scenario_state["page"] = page
     return page
 

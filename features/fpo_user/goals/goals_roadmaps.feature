@@ -1,5 +1,5 @@
 @fpo_user @goals
-Feature: Goals & Roadmaps
+Feature: Personalised Growth Roadmap
   Goals created from GenieAI conversations are listed with their roadmap
   bottlenecks; each roadmap is a series of stages with step statuses.
   Source: nep-liftoff-web app/presentation/GoalRoadmap, ChatHistorySidebar
@@ -9,9 +9,9 @@ Feature: Goals & Roadmaps
 
   @smoke @GOAL_001
   Scenario: Goals and Roadmap opens from the conversation sidebar
-    When I open the "Goals and Roadmap" entry in the conversation sidebar
+    When I open the "Personalised Growth Roadmap" entry in the conversation sidebar
     Then I should be on the "/goals" page
-    And I should see the heading "Goals & Roadmaps"
+    And I should see the heading "Personalised Growth Roadmap"
     And the goals page should list goals or say there are none yet
 
   @regression @GOAL_002

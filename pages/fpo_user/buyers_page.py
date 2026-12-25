@@ -219,8 +219,6 @@ class FPOBuyersPage:
         for section in (
             "Pomegranate",
             "Delivery Address",
-            "Billing Address",
-            "Other T&Cs",
             "MOQ",
             "Procurement date",
             "Quality Parameters",

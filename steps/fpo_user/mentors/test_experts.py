@@ -80,7 +80,7 @@ def pick_facet(page: Page, facet: str):
     experts.click(option)
     expect(option).to_have_attribute("aria-selected", "true")
     page.keyboard.press("Escape")
-    page.get_by_role("heading", name="Experts").click()
+    page.get_by_role("heading", name="Experts", exact=True).click()
 
 
 @then(parsers.parse('the "{facet}" expert filter should show a count of {count:d}'))

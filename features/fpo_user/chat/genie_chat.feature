@@ -11,7 +11,7 @@ Feature: GenieAI conversation
   @regression @CHAT_001
   Scenario: An empty chat page is ready for a first question
     When I open the "/chat" page
-    Then the chat title should be "New Chat"
+    Then I should see the "New chat" button
     And the chat composer should be ready
 
   @smoke @CHAT_002
@@ -21,7 +21,7 @@ Feature: GenieAI conversation
     Then my question "What documents do I need to register an FPO?" should be shown
     And GenieAI should answer
     And the conversation should have its own URL
-    And the chat title should be "What documents do I need to register an FPO?"
+    And the conversation titled "What documents do I need to register an FPO?" should be listed
 
   @regression @CHAT_003
   Scenario: A follow-up question adds a second turn to the same conversation
@@ -78,17 +78,17 @@ Feature: GenieAI conversation
     Then the side panel should list results for that tab
 
   @regression @CHAT_010
-  Scenario: The back button returns home
+  Scenario: Home navigation returns home
     Given I have a GenieAI conversation about "How do I start a dairy business?"
-    When I click the chat back button
+    When I choose "Home" in the navigation
     Then I should be on the "/home" page
 
   @regression @CHAT_011
-  Scenario: The conversation sidebar starts collapsed in a conversation
+  Scenario: The conversation sidebar starts expanded and can be collapsed
     Given I have a GenieAI conversation about "How do I get a cold storage subsidy?"
-    Then the conversation sidebar should be collapsed
-    When I expand the conversation sidebar
     Then the conversation sidebar should be expanded
+    When I collapse the conversation sidebar
+    Then the conversation sidebar should be collapsed
 
   @regression @CHAT_012
   Scenario: A new conversation appears in recent conversations and can be reopened

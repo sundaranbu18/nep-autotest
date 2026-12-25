@@ -18,9 +18,9 @@ def _directory(page: Page) -> ServiceProvidersPage:
 
 
 def _row_name(row) -> str:
-    # Header text: category tag, then the provider name on its own line.
+    # Header text: category, initials, provider name, city and experience.
     lines = [line.strip() for line in row.inner_text().splitlines() if line.strip()]
-    return lines[1] if len(lines) > 1 else lines[0]
+    return lines[2] if len(lines) >= 3 else lines[-1]
 
 
 @when("I choose the first service provider category")

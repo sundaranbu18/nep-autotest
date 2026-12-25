@@ -73,6 +73,11 @@ class AuthManager:
         tmp.replace(path)
         return str(path)
 
+    def refresh_storage_state(self, persona_key: str) -> str:
+        path = self._state_path(self.require(persona_key))
+        path.unlink(missing_ok=True)
+        return self.storage_state(persona_key)
+
     @staticmethod
     def invalidate_all() -> None:
         for file in SETTINGS.auth_state_dir.glob("*.json"):

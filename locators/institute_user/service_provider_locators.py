@@ -1,7 +1,7 @@
 class ServiceProviderLocators:
     """Service Providers directory and the provider profile's request form."""
 
-    ROW_HEADERS = "main button[aria-expanded]"
+    ROW_HEADERS = "section button[aria-expanded]"
     SEARCH = "Search by name"
     LOAD_MORE_BUTTON = "Load more"
     HEADING = "Find a vetted service provider"

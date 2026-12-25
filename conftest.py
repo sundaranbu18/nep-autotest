@@ -325,19 +325,34 @@ def login_as(
         landing: str = "/home",
     ) -> Page:
 
-        state = auth.storage_state(persona)
+        def open_page(state: str) -> Page:
+            page = _configure(
+                new_context(storage_state=state)
+            ).new_page()
 
-        page = _configure(
-            new_context(storage_state=state)
-        ).new_page()
+            if viewport:
+                page.set_viewport_size(viewport)
 
-        if viewport:
-            page.set_viewport_size(viewport)
+            page.goto(
+                SETTINGS.url(landing),
+                wait_until="domcontentloaded",
+            )
+            return page
 
-        page.goto(
-            SETTINGS.url(landing),
-            wait_until="domcontentloaded",
-        )
+        def is_login_page(page: Page) -> bool:
+            current_url = page.url.split("?", 1)[0].rstrip("/")
+            login_url = SETTINGS.url("/login").rstrip("/")
+            return current_url == login_url
+
+        page = open_page(auth.storage_state(persona))
+        if is_login_page(page):
+            page.context.close()
+            page = open_page(auth.refresh_storage_state(persona))
+            if is_login_page(page):
+                raise AssertionError(
+                    f"Could not restore the {persona!r} session; "
+                    "the application still redirected to the login page."
+                )
 
         return page
 

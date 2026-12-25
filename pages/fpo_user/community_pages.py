@@ -57,12 +57,14 @@ class CommunityPage(BasePage):
             has=self.page.get_by_role("heading", level=3, name=founder, exact=True)
         )
 
-    def pick_first_option(self, filter_name: str) -> str:
+    def pick_first_option(self, filter_name: str) -> str | None:
         trigger = self.filter(filter_name)
         self.click(trigger)
         option = self.page.get_by_role("listbox").get_by_role("option").filter(
             has_not_text=re.compile(r"^All ")
         ).first
+        if not option.count():
+            return None
         label = option.inner_text().strip()
         self.click(option)
         return label

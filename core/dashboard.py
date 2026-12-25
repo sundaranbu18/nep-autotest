@@ -194,7 +194,7 @@ class Dashboard:
             return
         rows = []
         for nodeid, row in self.results.items():
-            folder = re.search(r"step_defs/(\w+)/", nodeid)
+            folder = re.search(r"steps/(\w+)/", nodeid)
             row["role"] = ROLES.get(folder[1] if folder else "", "Other")
             rows.append(row)
         rows.sort(key=lambda r: (list(ROLES.values()) + ["Other"]).index(r["role"]))
